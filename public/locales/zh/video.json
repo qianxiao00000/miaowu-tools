@@ -1,0 +1,181 @@
+{
+  "changeSpeed": {
+    "description": "调节视频播放速度，在快进或慢放的同时保持音画同步。支持多种倍速与常见视频格式。",
+    "inputTitle": "输入视频",
+    "resultTitle": "调速后的视频",
+    "shortDescription": "调节视频播放倍速",
+    "title": "视频变速",
+    "toolInfo": {
+      "title": "关于{{title}}",
+      "longDescription": "{{title}}支持在本地直接调节视频播放速度，提供 0.25x 至 4x 倍速区间，可制作快进或慢动作效果，同时保持音频与画面同步。兼容常见视频格式，并尽可能保留原片画质。"
+    },
+    "options": "调速选项",
+    "speedLabel": "倍速：x"
+  },
+  "compress": {
+    "default": "默认",
+    "description": "通过调整分辨率（如 240p、480p、720p 等）与画质参数压缩视频，在保持可接受观感的前提下缩减文件体积。支持 MP4、WebM、OGG 等常见格式。",
+    "inputTitle": "输入视频",
+    "loadingText": "正在压缩视频...",
+    "lossless": "无损",
+    "quality": "画质（CRF）",
+    "resolution": "分辨率",
+    "resultTitle": "压缩后的视频",
+    "shortDescription": "通过调整分辨率与画质压缩视频体积",
+    "title": "压缩视频",
+    "worst": "最低画质"
+  },
+  "cropVideo": {
+    "cropCoordinates": "裁剪区域坐标",
+    "croppingVideo": "正在裁剪视频...",
+    "description": "裁剪视频画面，去除多余边缘或黑边。",
+    "errorBeyondHeight": "裁剪区域超出视频高度（{{height}} 像素）",
+    "errorBeyondWidth": "裁剪区域超出视频宽度（{{width}} 像素）",
+    "errorCroppingVideo": "视频裁剪失败，请检查裁剪参数及视频文件。",
+    "errorLoadingDimensions": "无法读取视频分辨率",
+    "errorNonNegativeCoordinates": "X 和 Y 坐标不能为负数",
+    "errorPositiveDimensions": "宽度和高度必须大于 0",
+    "height": "高度",
+    "inputTitle": "输入视频",
+    "loadVideoForDimensions": "导入视频后将显示原始分辨率",
+    "longDescription": "按指定坐标与宽高精准裁剪视频画面，轻松去除黑边、调整画面比例或聚焦主体内容。支持 MP4、MOV、AVI 等常见格式。",
+    "resultTitle": "裁剪后的视频",
+    "shortDescription": "裁剪视频画面并去除多余区域",
+    "title": "裁剪视频",
+    "toolInfo": {
+      "description": "通过设置起始坐标（X、Y）及目标宽高，精准裁剪视频画面并去除不需要的区域。",
+      "title": "裁剪视频"
+    },
+    "videoDimensions": "视频分辨率：{{width}} × {{height}} 像素",
+    "videoInformation": "视频信息",
+    "width": "宽度",
+    "xCoordinate": "X（左侧）",
+    "yCoordinate": "Y（顶部）"
+  },
+  "flip": {
+    "description": "对视频进行水平镜像或垂直倒置翻转，校正拍摄方向或制作镜像特效。",
+    "horizontalLabel": "水平翻转（镜像）",
+    "inputTitle": "输入视频",
+    "orientation": "翻转方向",
+    "resultTitle": "翻转后的视频",
+    "shortDescription": "水平或垂直翻转视频画面",
+    "title": "翻转视频",
+    "verticalLabel": "垂直翻转（上下倒置）"
+  },
+  "gif": {
+    "changeSpeed": {
+      "description": "调节 GIF 动图的播放速度，在加快或放慢节奏的同时保持动画流畅。",
+      "shortDescription": "调节 GIF 动图播放速度",
+      "title": "GIF 变速",
+      "inputTitle": "输入 GIF",
+      "options": {
+        "speedLabel": "倍速：x",
+        "title": "调速选项"
+      },
+      "resultTitle": "调速后的 GIF"
+    },
+    "imagesToGif": {
+      "title": "图片转 GIF",
+      "description": "将多张图片合成为动态 GIF。自由排布帧顺序、设定帧间隔或帧率，快速生成流畅动图。",
+      "shortDescription": "将多张图片合成为动态 GIF",
+      "inputTitle": "输入图片",
+      "resultTitle": "生成的 GIF",
+      "loadingText": "正在生成 GIF...",
+      "frameOptions": "帧率与间隔",
+      "frameDelayDescription": "每帧停留时长，单位为毫秒（例如 500 表示每帧 0.5 秒）",
+      "frameRateDescription": "以每秒帧数（FPS）设定动画播放速度",
+      "frameRateValueDescription": "输入目标数值",
+      "frameDelay": "单帧延迟",
+      "frameRate": "帧率（FPS）"
+    }
+  },
+  "loop": {
+    "description": "将原始视频按指定次数重复拼接，生成循环播放视频。",
+    "inputTitle": "输入视频",
+    "loops": "循环设置",
+    "numberOfLoops": "循环次数",
+    "resultTitle": "循环后的视频",
+    "shortDescription": "按指定次数生成循环视频",
+    "title": "循环视频",
+    "toolInfo": {
+      "description": "将原视频按设定的次数连续重复拼接，快速生成循环视频。",
+      "title": "关于{{title}}"
+    }
+  },
+  "mergeVideo": {
+    "description": "将多个视频文件按顺序合并为一个连续视频。",
+    "longDescription": "导入多个视频并按需排好先后顺序，即可快速拼接为一个完整的视频文件，方便后续剪辑或分享。",
+    "shortDescription": "将多个视频按顺序合并为一个文件",
+    "title": "合并视频",
+    "inputTitle": "输入视频",
+    "resultTitle": "合并后的视频"
+  },
+  "rotate": {
+    "180Degrees": "180°（上下颠倒）",
+    "270Degrees": "逆时针 90°（270°）",
+    "90Degrees": "顺时针 90°",
+    "description": "将视频旋转 90°、180° 或 270°，快速校正竖拍横放等方向问题。",
+    "inputTitle": "输入视频",
+    "resultTitle": "旋转后的视频",
+    "rotation": "旋转角度",
+    "shortDescription": "按 90°/180°/270° 旋转视频",
+    "title": "旋转视频"
+  },
+  "trim": {
+    "description": "指定起止时间精准截取视频片段，快速去除片头或片尾多余内容。",
+    "endTime": "结束时间",
+    "inputTitle": "输入视频",
+    "resultTitle": "截取后的视频",
+    "shortDescription": "按起止时间截取视频片段",
+    "startTime": "开始时间",
+    "timestamps": "时间区间",
+    "title": "截取视频"
+  },
+  "addAudio": {
+    "audioFile": "音频文件",
+    "audioInputTitle": "输入音频",
+    "description": "为视频添加配乐或旁白音轨。支持替换原声或与原声混音，可自由调节音量、设置循环播放，并精确指定音轨的起止时间。兼容主流音视频格式。",
+    "durationMode": "播放区间",
+    "endTime": "结束时间",
+    "endTimeDesc": "新音轨停止播放的时间点（HH:MM:SS.mm）",
+    "loadingText": "正在合成音轨...",
+    "loop": "循环播放（重复音频直至视频结束或到达设定结束时间）",
+    "loopOption": "循环选项",
+    "mode": "混音模式",
+    "modeMix": "混音（保留原声并叠加新音轨）",
+    "modeReplace": "替换原音频",
+    "noLoop": "不循环（仅播放一次）",
+    "resultTitle": "合成后的视频",
+    "shortDescription": "为视频添加、混合或替换音轨",
+    "startTime": "开始时间",
+    "startTimeDesc": "新音轨开始播放的时间点（HH:MM:SS.mm）",
+    "timing": "时间轴设置",
+    "timingDefault": "默认（跟随视频全程）",
+    "timingEnd": "指定结束时间",
+    "timingModeDesc": "设置新音轨在视频时间轴上的生效区间",
+    "timingStart": "指定开始时间",
+    "timingStartEnd": "指定开始与结束时间",
+    "title": "视频添加音频",
+    "videoInputTitle": "输入视频",
+    "volume": "新音轨音量",
+    "volumeDesc": "调节新增音轨的音量大小"
+  },
+  "resize": {
+    "customDimensions": "自定义尺寸",
+    "customMode": "自定义分辨率",
+    "customModeDesc": "手动输入目标宽度与高度",
+    "description": "将视频调整为 240p、360p、480p、720p、1080p 等标准分辨率，或自定义具体宽高。默认锁定宽高比避免画面拉伸，支持 MP4、WebM、OGG 等格式。",
+    "height": "高度（像素）",
+    "inputTitle": "输入视频",
+    "loadingText": "正在调整视频分辨率...",
+    "maintainAspectRatio": "保持宽高比",
+    "mode": "调整模式",
+    "presetMode": "预设分辨率",
+    "presetModeDesc": "从常用标准视频分辨率中选择",
+    "resolution": "分辨率",
+    "resultTitle": "调整后的视频",
+    "shortDescription": "将视频调整为指定分辨率",
+    "title": "调整视频分辨率",
+    "width": "宽度（像素）"
+  }
+}

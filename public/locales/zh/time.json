@@ -1,0 +1,226 @@
+{
+  "checkLeapYears": {
+    "description": "判断指定年份是否为闰年，并查看闰年规则说明。",
+    "exampleDescription": "假设有位朋友出生在闰年 2 月 29 日，每四年才能过一次真正的阳历生日。为了提前记下她未来的生日年份，我们输入 2025 到 2040 年的年份列表，工具会自动标出其中的闰年，方便提前做好生日提醒。",
+    "exampleTitle": "查找 2 月 29 日的生日年份",
+    "inputTitle": "输入年份",
+    "resultTitle": "判断结果",
+    "shortDescription": "批量判断年份是否为闰年",
+    "title": "闰年检测",
+    "toolInfo": {
+      "description": "闰年会在 2 月增加一天（2 月 29 日），以弥补回归年与历法年的微小差距。判断规则为：能被 4 整除但不能被 100 整除，或能被 400 整除的年份即为闰年。",
+      "title": "什么是闰年？"
+    }
+  },
+  "convertDaysToHours": {
+    "addHoursName": "附加小时单位",
+    "addHoursNameDescription": "在输出结果末尾自动附加 \"hours\" 单位。",
+    "description": "按自定义格式将天数批量换算为小时数。",
+    "hoursName": "小时单位后缀",
+    "shortDescription": "将天数快速换算为小时数",
+    "title": "天数转小时",
+    "toolInfo": {
+      "description": "将天数快速换算为小时数，支持纯数字或带单位的输入格式，并可选择是否在结果后附加小时单位。",
+      "title": "天数转小时"
+    }
+  },
+  "convertHoursToDays": {
+    "addDaysName": "附加天数单位",
+    "addDaysNameDescription": "在输出结果末尾自动附加 \"days\" 单位。",
+    "daysName": "天数单位后缀",
+    "description": "按自定义格式将小时数批量换算为天数。",
+    "shortDescription": "将小时数快速换算为天数",
+    "title": "小时转天数",
+    "toolInfo": {
+      "description": "将小时数快速换算为天数，支持纯数字或带单位的输入格式，并可选择是否在结果后附加天数单位。",
+      "title": "小时转天数"
+    }
+  },
+  "convertSecondsToTime": {
+    "addPadding": "高位补零",
+    "addPaddingDescription": "将不足两位的小时、分钟和秒数在前面补零（如 05）。",
+    "description": "将总秒数转换为易读的时间格式（HH:MM:SS），输入秒数即可即时换算。",
+    "shortDescription": "将秒数转换为 时:分:秒 格式",
+    "timePadding": "补零格式",
+    "title": "秒数转时间格式",
+    "toolInfo": {
+      "title": "什么是 {{title}}？"
+    }
+  },
+  "convertTimeToDecimal": {
+    "description": "将标准时长（HH:MM:SS）换算为对应的小数小时数值。",
+    "longDescription": "将格式化的时长（HH:MM:SS 或 HH:MM）转换为等价的小数小时值。小时支持任意正整数，分钟和秒支持 0~59 的一位或两位数（例如 12:5 或 12:05）。非常适合工时统计、薪资核算、按时计费与数据分析——例如 03:26:00 换算为 3.43 小时，12:5 换算为 12.08 小时。",
+    "shortDescription": "将时长（HH:MM:SS）转换为小数小时值",
+    "title": "时间转小数小时"
+  },
+  "convertTimeToSeconds": {
+    "description": "将格式化时间（HH:MM:SS）快速换算为总秒数。",
+    "inputTitle": "输入时间",
+    "resultTitle": "总秒数",
+    "shortDescription": "将 时:分:秒 格式换算为总秒数",
+    "title": "时间格式转秒数",
+    "toolInfo": {
+      "description": "将格式化的时间字符串（HH:MM:SS）一键换算为总秒数，方便计算持续时长与时间间隔。",
+      "title": "时间格式转秒数"
+    }
+  },
+  "convertUnixToDate": {
+    "addUtcLabel": "附加 \"UTC\" 标识",
+    "addUtcLabelDescription": "在转换后的日期末尾显示 \"UTC\"（仅 UTC 模式下生效）",
+    "date-to-unix": "日期 → 时间戳",
+    "description": "支持将 Unix 时间戳转换为可读日期，或将格式化日期反转为 Unix 时间戳。",
+    "optionsTitle": "转换方向",
+    "shortDescription": "时间戳与可读日期双向互转",
+    "title": "时间戳转换",
+    "toolInfo": {
+      "description": "实现 Unix 时间戳（秒级）与人类可读日期（如 YYYY-MM-DD HH:MM:SS）之间的双向转换。支持 UTC、本地时区或自定义时区偏移（如 YYYY-MM-DD HH:MM:SS +08:00）；若未指定偏移且未开启本地时区，默认按 UTC (+00:00) 处理。",
+      "title": "时间戳转换"
+    },
+    "tzOptions": "时区设置",
+    "unix-to-date": "时间戳 → 日期",
+    "useLocalTime": "使用本地时区",
+    "useLocalTimeDescription": "按当前设备本地时区显示日期，而非 UTC",
+    "useUTC": "使用 UTC"
+  },
+  "crontabGuru": {
+    "description": "将 Cron 定时表达式翻译为通俗易懂的中文执行说明，支持实时语法校验与多行批量解析。",
+    "longDescription": "内置 Cron 表达式解析与语法校验器，可将定时任务语法转为清晰直观的中文说明。",
+    "shortDescription": "将 Cron 定时语法翻译为通俗中文",
+    "title": "Cron 解析"
+  },
+  "discordTimestamp": {
+    "description": "将日期时间转换为 Discord 专属动态时间戳，自动适配每位查看者的本地时区与语言。",
+    "formats": {
+      "description": "选择时间戳在 Discord 中的显示样式，悬停各项可查看预览示例",
+      "long_date": "长日期（例：2025年1月1日）",
+      "long_datetime": "长日期和时间（例：2025年1月1日 星期一 14:30）",
+      "long_time": "长时间（例：14:30:00）",
+      "relative": "相对时间（例：2小时前）",
+      "short_date": "短日期（例：01/01/2025）",
+      "short_datetime": "短日期和时间（例：2025年1月1日 14:30）",
+      "short_time": "短时间（例：14:30）",
+      "title": "时间戳格式"
+    },
+    "inputTitle": "输入日期时间",
+    "name": "Discord 时间戳生成器",
+    "outputTitle": "Discord 时间戳",
+    "shortDescription": "根据日期一键生成 Discord 动态时间戳",
+    "toolInfo": {
+      "description": "Discord 时间戳是一种支持动态显示日期时间的特殊语法，能自动换算为每位查看者所在时区与语言的当地时间。每行输入一个日期时间并选择样式，即可直接复制粘贴至 Discord 使用。工具按行独立处理：空行原样保留，无效行标注 ❌，有效日期即时转换；开启 UTC 模式可确保结果不受本地时区影响。",
+      "title": "什么是 Discord 时间戳？"
+    },
+    "utc": {
+      "description": "将输入的日期时间视为 UTC 时间；关闭则按当前本地时区解析",
+      "label": "强制使用 UTC",
+      "title": "输入选项"
+    }
+  },
+  "timeBetweenDates": {
+    "description": "精确计算两个日期时间相差的天数、工作日与时分秒，或从指定日期往前/往后推算目标日期。",
+    "endDate": "结束日期",
+    "endDateTime": "结束日期和时间",
+    "endTime": "结束时间",
+    "endTimezone": "结束时区",
+    "shortDescription": "计算相差天数、工作日与日期加减推算",
+    "startDate": "开始日期",
+    "startDateTime": "开始日期和时间",
+    "startTime": "开始时间",
+    "startTimezone": "开始时区",
+    "title": "日期间隔计算",
+    "toolInfo": {
+      "description": "精确计算两个日期时间点之间的差值与日期加减推算。",
+      "title": "日期间隔计算"
+    }
+  },
+  "truncateClockTime": {
+    "description": "去除时钟时间中的秒数或分钟数，快速将时间对齐到整分钟、整小时或指定精度。",
+    "printDroppedComponents": "保留被截断位",
+    "shortDescription": "按指定精度截断时钟时间的秒或分钟",
+    "timePadding": "补零格式",
+    "title": "截断时钟时间",
+    "toolInfo": {
+      "title": "什么是 {{title}}？"
+    },
+    "truncateMinutesAndSeconds": "截断分钟和秒",
+    "truncateMinutesAndSecondsDescription": "同时移除时钟时间中的分钟与秒数部分。",
+    "truncateOnlySeconds": "仅截断秒数",
+    "truncateOnlySecondsDescription": "仅移除时钟时间中的秒数部分。",
+    "truncationSide": "截断精度",
+    "useZeroPadding": "两位数补零",
+    "zeroPaddingDescription": "将时、分、秒统一格式化为两位数（不足两位前补 0）。",
+    "zeroPrintDescription": "将被移除的分钟或秒数显示为 \"00\"，而非直接省略。",
+    "zeroPrintTruncatedParts": "被截断位补 00 显示"
+  },
+  "convertDateToUnix": {
+    "description": "将可读日期快速转换为 Unix 时间戳。",
+    "options": "选项",
+    "outputOptions": "输出选项",
+    "shortDescription": "将可读日期转换为 Unix 时间戳",
+    "title": "日期转 Unix 时间戳",
+    "toolInfo": {
+      "description": "将人类可读的日期格式（例如 YYYY-MM-DD HH:MM:SS）转换为 Unix 时间戳。支持指定 UTC 偏移量（例如 YYYY-MM-DD HH:MM:SS +08:00）或按本地时区计算；若既未提供偏移量也未开启本地时区，则默认按 +00:00（UTC）计算。",
+      "title": "日期转 Unix 时间戳"
+    },
+    "useLocalTime": "使用本地时区",
+    "useLocalTimeDescription": "将输入的日期和时间按当前本地时区处理，输入中附带的其他时区说明将被忽略。"
+  },
+  "dateWeekdayCalculator": {
+    "dateSelection": "日期",
+    "dayDescription": "日",
+    "description": "查找指定年份范围内，某月某日恰好落为目标星期几的所有年份。",
+    "endYearDescription": "结束年份",
+    "errors": {
+      "emptyInput": "所有字段均为必填项",
+      "fallback": "输入无效",
+      "invalidDate": "所选月份中不存在该日期",
+      "invalidDay": "日期必须在 1 到 31 之间",
+      "invalidMonth": "月份必须在 1 到 12 之间",
+      "invalidWeekday": "无效的星期",
+      "invalidYear": "年份必须为 1 到 9999 之间的整数",
+      "invalidYearRange": "开始年份必须小于或等于结束年份"
+    },
+    "foundMatches_one": "找到 {{count}} 个匹配的年份",
+    "foundMatches_other": "找到 {{count}} 个匹配的年份",
+    "longDescription": "选择月份、日期和目标星期几，再设定起始与结束年份。计算器会遍历范围内的每一年，并以完整日期格式列出所有匹配结果。支持 2 月 29 日（非闰年自动跳过），若输入无效日期（如 4 月 31 日）或错误年份范围则会给出明确提示。",
+    "monthDescription": "月份",
+    "months": {
+      "1": "一月",
+      "2": "二月",
+      "3": "三月",
+      "4": "四月",
+      "5": "五月",
+      "6": "六月",
+      "7": "七月",
+      "8": "八月",
+      "9": "九月",
+      "10": "十月",
+      "11": "十一月",
+      "12": "十二月"
+    },
+    "noMatches": "在所选年份范围内未找到匹配的年份。",
+    "resultTitle": "匹配的年份",
+    "shortDescription": "查找某月某日恰好为指定星期几的年份",
+    "startYearDescription": "开始年份",
+    "title": "日期星期计算器",
+    "toolInfo": {
+      "title": "什么是 {{title}}？"
+    },
+    "weekdayDescription": "目标星期",
+    "weekdaySelection": "星期",
+    "weekdays": {
+      "friday": "星期五",
+      "monday": "星期一",
+      "saturday": "星期六",
+      "sunday": "星期日",
+      "thursday": "星期四",
+      "tuesday": "星期二",
+      "wednesday": "星期三"
+    },
+    "yearRange": "年份范围"
+  },
+  "batchRename": {
+    "title": "批量重命名",
+    "description": "拖入一批本地文件，组合前缀、后缀、查找替换、自动编号与日期规则，预览后一键重命名。",
+    "shortDescription": "前缀 · 编号 · 替换 · 日期一键改名"
+  }
+}

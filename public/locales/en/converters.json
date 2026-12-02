@@ -1,0 +1,117 @@
+{
+  "wordToPdf": {
+    "title": "Word to PDF",
+    "description": "Convert Word (.docx) documents into vector PDF files locally.",
+    "shortDescription": "Convert Word (.docx) to vector PDF offline",
+    "longDescription": "Convert Word (.docx) files into crisp vector PDF documents offline without external Office software."
+  },
+  "pdfToWord": {
+    "title": "PDF to Word / Markdown / TXT",
+    "description": "Extract text from PDF documents and export to Word (.docx), Markdown, or TXT.",
+    "shortDescription": "Convert PDF into Word, Markdown, or plain text",
+    "longDescription": "Extract text page by page from PDF files into editable Word (.docx), Markdown, or TXT files."
+  },
+  "wordToMarkdown": {
+    "title": "Word to Markdown / HTML / TXT",
+    "description": "Convert Word (.docx) files into clean Markdown, HTML, or plain text.",
+    "shortDescription": "Export Word (.docx) to Markdown, HTML, or TXT",
+    "longDescription": "Convert Word documents to structured Markdown, standalone HTML, or plain text."
+  },
+  "markdownToDoc": {
+    "title": "Markdown to PDF / Word / HTML",
+    "description": "Export Markdown files or text into styled PDF, Word (.docx), or HTML.",
+    "shortDescription": "Convert Markdown to PDF, Word, or HTML",
+    "longDescription": "Upload a Markdown file or paste text to generate clean PDF, Word (.docx), or HTML."
+  },
+  "excelConverter": {
+    "title": "Excel to PDF / CSV / JSON / HTML",
+    "description": "Convert Excel (.xlsx/.xls) sheets to PDF, CSV, JSON, or HTML tables.",
+    "shortDescription": "Export Excel sheets to PDF, CSV, JSON, or HTML",
+    "longDescription": "Pick any worksheet from an Excel workbook and export to vector PDF, CSV, JSON, or HTML."
+  },
+  "dataToExcel": {
+    "title": "CSV / JSON to Excel",
+    "description": "Convert CSV tables or JSON arrays into standard Excel (.xlsx) workbooks.",
+    "shortDescription": "Turn CSV or JSON into Excel (.xlsx)",
+    "longDescription": "Upload or paste CSV or JSON data to generate a formatted .xlsx spreadsheet."
+  },
+  "htmlConverter": {
+    "title": "HTML to PDF / Word / Markdown",
+    "description": "Convert HTML files or snippets into PDF, Word (.docx), or Markdown.",
+    "shortDescription": "Convert HTML to PDF, Word, or Markdown",
+    "longDescription": "Convert HTML files or code into vector PDF, editable Word documents, or Markdown."
+  },
+  "textToDoc": {
+    "title": "TXT to PDF / Word",
+    "description": "Format plain text (.txt) and export to PDF or Word (.docx).",
+    "shortDescription": "Export plain text to PDF or Word (.docx)",
+    "longDescription": "Convert plain text files or notes into clean PDF or Word documents with custom typography."
+  },
+  "audioConverter": {
+    "description": "Convert audio files between different formats.",
+    "inputTitle": "Audio Input",
+    "longDescription": "This tool allows you to convert audio files from one format to another, supporting a wide range of audio formats for seamless conversion.",
+    "outputFormat": "output Format",
+    "outputFormatDescription": "Select the desired output audio format",
+    "outputTitle": "Converted Audio",
+    "shortDescription": "Convert audio files to various formats.",
+    "title": "Audio Converter"
+  },
+  "convertToJPG": {
+    "description": "Convert various image formats to JPG with customizable quality and background color settings.",
+    "failedToConvert": "Conversion of image(s) to JPG failed. Please try again.",
+    "inputTitle": "Input Images",
+    "options": {
+      "colorDescription": "Background color (for transparent images)",
+      "quality": "Conversion Quality:",
+      "qualityDescription": "Higher values = better quality, larger file size",
+      "title": "Conversion Settings"
+    },
+    "resultTitle": "JPG Images",
+    "shortDescription": "Convert images to JPG Format with quality control",
+    "title": "Convert Images to JPG"
+  },
+  "convertToWebp": {
+    "description": "Convert various image formats to WebP format with customizable quality and background color settings.",
+    "failedToConvert": "Conversion of image(s) to WebP failed. Please try again.",
+    "inputTitle": "Input Images",
+    "options": {
+      "colorDescription": "Background color (for transparent images)",
+      "quality": "Conversion Quality:",
+      "qualityDescription": "Higher values = better quality, larger file size",
+      "title": "Conversion Settings"
+    },
+    "resultTitle": "WEBP Images",
+    "shortDescription": "Convert Images to WebP Format with quality control.",
+    "title": "Convert Images to WebP"
+  },
+  "videoToGif": {
+    "description": "Convert video files to animated GIF format. Extract specific time ranges and create shareable animated images.",
+    "inputTitle": "Input Video",
+    "options": {
+      "endTime": "End Time",
+      "high": "High",
+      "low": "Low",
+      "mid": "Medium",
+      "quality": "Quality",
+      "startTime": "Start Time",
+      "timestamps": "Timestamps",
+      "ultra": "Ultra"
+    },
+    "resultTitle": "Output GIF",
+    "shortDescription": "Convert video to animated GIF",
+    "title": "Video to GIF"
+  },
+  "pptToPdf": {
+    "title": "PPT to PDF / Markdown / TXT",
+    "description": "Convert PowerPoint (.pptx) slides to PDF, Markdown, or plain text offline.",
+    "shortDescription": "Convert PPTX to PDF or extract slide text",
+    "longDescription": "Extract slides from .pptx files and export as vector PDF, Markdown, or TXT."
+  },
+  "subtitleConverter": {
+    "title": "Subtitle Converter & Text Extractor",
+    "description": "Convert SRT, VTT, and ASS subtitles, shift timestamps, or extract plain text.",
+    "shortDescription": "Convert SRT/VTT/ASS, shift timing, or extract transcript",
+    "longDescription": "Convert between subtitle formats, offset timing, and export clean text transcripts."
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "duplicate": {
+    "concatenate": "顺序拼接",
+    "concatenateDescription": "将每份副本整体首尾拼接（取消勾选则逐项交替穿插）",
+    "copyDescription": "重复份数（支持小数）",
+    "description": "快速批量复制列表项，本地离线即刻处理。输入列表并设置重复倍数与排列方式，适合数据扩展、测试造数或构建重复模板。",
+    "duplicationOptions": "重复选项",
+    "error": "错误",
+    "example1Description": "演示如何将一组单词列表整体重复多份。",
+    "example1Title": "简单重复",
+    "example2Description": "演示如何以倒序方式重复生成列表。",
+    "example2Title": "倒序重复",
+    "example3Description": "演示如何将重复项逐条交替穿插，而非整体拼接。",
+    "example3Title": "交替穿插",
+    "example4Description": "演示如何使用小数倍数来重复生成部分列表项。",
+    "example4Title": "按小数倍重复",
+    "examples": {
+      "fractional": {
+        "description": "演示如何使用小数倍数来重复生成部分列表项。",
+        "title": "按小数倍重复"
+      },
+      "interweave": {
+        "description": "演示如何将重复项逐条交替穿插，而非整体拼接。",
+        "title": "交替穿插"
+      },
+      "reverse": {
+        "description": "演示如何以倒序方式重复生成列表。",
+        "title": "倒序重复"
+      },
+      "simple": {
+        "description": "演示如何将一组单词列表整体重复多份。",
+        "title": "简单重复"
+      }
+    },
+    "inputTitle": "输入列表",
+    "joinSeparatorDescription": "用于连接输出结果中各列表项的分隔符",
+    "resultTitle": "重复后的列表",
+    "reverse": "倒序排列",
+    "reverseDescription": "将重复生成的列表项按倒序排列",
+    "shortDescription": "按指定条件批量复制列表项",
+    "splitByRegex": "按正则表达式拆分",
+    "splitBySymbol": "按字符拆分",
+    "splitOptions": "拆分选项",
+    "splitSeparatorDescription": "用于拆分输入列表的分隔符",
+    "title": "重复列表项",
+    "toolInfo": {
+      "description": "快速批量复制列表中的条目。支持自定义重复份数（含小数倍）、选择整体拼接或逐项穿插，还可将副本倒序排列，非常适合生成测试数据、扩展列表或制作重复文本模式。",
+      "title": "列表项重复"
+    },
+    "unknownError": "发生未知错误",
+    "validation": {
+      "copyMustBeNumber": "重复份数必须是数字",
+      "copyMustBePositive": "重复份数必须大于 0",
+      "copyRequired": "请输入重复份数",
+      "joinSeparatorRequired": "请填写输出连接分隔符",
+      "separatorRequired": "请填写拆分分隔符"
+    }
+  },
+  "findMostPopular": {
+    "description": "快速统计列表中出现次数最多的条目，本地离线即刻分析。适合数据分析、热点统计与频次排查。",
+    "displayFormatDescription": "选择高频项的展示格式",
+    "displayOptions": {
+      "count": "显示出现次数",
+      "percentage": "显示占比百分比",
+      "total": "显示总条目数"
+    },
+    "extractListItems": "列表项拆分方式",
+    "ignoreItemCase": "忽略大小写",
+    "ignoreItemCaseDescription": "统一转为小写后再进行比对。",
+    "inputTitle": "输入列表",
+    "itemComparison": "条目比对选项",
+    "outputFormat": "统计结果格式",
+    "removeEmptyItems": "移除空项",
+    "removeEmptyItemsDescription": "统计时自动忽略空白条目。",
+    "resultTitle": "高频统计结果",
+    "shortDescription": "统计列表中出现频率最高的条目",
+    "sortOptions": {
+      "alphabetic": "按字母顺序排序",
+      "count": "按出现次数排序"
+    },
+    "sortingMethodDescription": "选择结果排序方式。",
+    "splitOperators": {
+      "regex": {
+        "description": "使用正则表达式拆分输入列表项。",
+        "title": "使用正则拆分"
+      },
+      "symbol": {
+        "description": "使用指定字符拆分输入列表项。",
+        "title": "使用字符拆分"
+      }
+    },
+    "splitSeparatorDescription": "输入分隔符号或正则表达式。",
+    "title": "统计高频项",
+    "trimItems": "去除首尾空格",
+    "trimItemsDescription": "比对前自动清除每个条目前后的多余空格。"
+  },
+  "findUnique": {
+    "caseSensitiveItems": "区分大小写",
+    "caseSensitiveItemsDescription": "将大小写不同的条目视为不同元素分别保留。",
+    "delimiterDescription": "输入分隔符号或正则表达式。",
+    "description": "快速提取列表中的唯一条目并去除重复项，本地离线即刻完成。适合数据清洗、名单去重与元素筛选。",
+    "findAbsolutelyUniqueItems": "仅保留完全不重复的项",
+    "findAbsolutelyUniqueItemsDescription": "只输出在列表中恰好仅出现过一次的条目。",
+    "inputListDelimiter": "输入列表分隔符",
+    "inputTitle": "输入列表",
+    "outputListDelimiter": "输出列表分隔符",
+    "resultTitle": "唯一项结果",
+    "shortDescription": "去除重复项，提取列表中的唯一条目",
+    "skipEmptyItems": "跳过空项",
+    "skipEmptyItemsDescription": "输出结果中不包含空白条目。",
+    "title": "列表去重",
+    "trimItems": "去除首尾空格",
+    "trimItemsDescription": "比对前先移除每个条目前后的空白字符。",
+    "uniqueItemOptions": "去重选项"
+  },
+  "reverse": {
+    "description": "一键倒序输出所有列表项，本地离线即刻处理。支持任意字符或正则拆分输入项，并可自定义反转后的输出分隔符。",
+    "inputTitle": "输入列表",
+    "itemSeparator": "输入项分隔符",
+    "itemSeparatorDescription": "输入分隔符号或正则表达式。",
+    "outputListOptions": "输出选项",
+    "outputSeparatorDescription": "设置输出列表的条目分隔符。",
+    "resultTitle": "反转后的列表",
+    "shortDescription": "快速倒序反转列表",
+    "splitOperators": {
+      "regex": {
+        "description": "使用正则表达式拆分输入列表项。",
+        "title": "使用正则拆分"
+      },
+      "symbol": {
+        "description": "使用指定字符拆分输入列表项。",
+        "title": "使用字符拆分"
+      }
+    },
+    "splitterMode": "拆分方式",
+    "title": "反转列表",
+    "toolInfo": {
+      "description": "用于快速颠倒列表中所有条目的排列顺序。工具会先按设定规则将输入文本拆分为独立条目，再从末尾到开头依次重新输出。支持数字、单词、句子等任意文本内容，输入分隔符还支持正则表达式（例如 /[;,]/ 可同时按逗号或分号拆分）。输入和输出分隔符默认均为逗号，可按需自由定制。",
+      "title": "什么是列表反转工具？"
+    }
+  },
+  "rotate": {
+    "description": "快速将列表项按指定步数向左或向右循环移位，本地离线即刻处理。适合数据轮转、队列偏移或列表重排。",
+    "shortDescription": "按指定步数循环移动列表项",
+    "title": "列表循环移位"
+  },
+  "shuffle": {
+    "delimiterDescription": "输入分隔符号或正则表达式。",
+    "description": "一键将列表项随机打乱重排，本地离线即刻生成。适合抽奖抽签、随机分组或打乱有序测试数据。",
+    "inputListSeparator": "输入列表分隔符",
+    "inputTitle": "输入列表",
+    "joinSeparatorDescription": "设置打乱后列表的条目分隔符。",
+    "outputLengthDescription": "指定输出多少条随机结果",
+    "resultTitle": "随机打乱结果",
+    "shortDescription": "随机打乱列表项的排列顺序",
+    "shuffledListLength": "输出条目数量",
+    "shuffledListSeparator": "输出列表分隔符",
+    "title": "随机打乱"
+  },
+  "sort": {
+    "caseSensitive": "区分大小写排序",
+    "caseSensitiveDescription": "区分大小写字母顺序：升序排列时大写字母排在小写字母之前（仅字母排序模式生效）。",
+    "description": "快速对列表项进行升序或降序排列，支持按字母、数值或长度排序，本地离线即刻整理，轻松打造整洁有序的数据列表。",
+    "inputItemSeparator": "输入项分隔符",
+    "inputTitle": "输入列表",
+    "joinSeparatorDescription": "设置排序后列表条目之间的连接分隔符。",
+    "orderDescription": "选择排列顺序。",
+    "orderOptions": {
+      "decreasing": "降序排列",
+      "increasing": "升序排列"
+    },
+    "removeDuplicates": "去除重复项",
+    "removeDuplicatesDescription": "自动删除列表中重复出现的条目。",
+    "resultTitle": "排序结果",
+    "shortDescription": "按指定规则对列表项排序",
+    "sortMethod": "排序方式",
+    "sortMethodDescription": "选择排序依据。",
+    "sortOptions": {
+      "alphabetic": "按字母顺序",
+      "length": "按文本长度",
+      "numeric": "按数值大小"
+    },
+    "sortedItemProperties": "排序结果选项",
+    "splitOperators": {
+      "regex": {
+        "description": "使用正则表达式拆分输入列表项。",
+        "title": "使用正则拆分"
+      },
+      "symbol": {
+        "description": "使用指定字符拆分输入列表项。",
+        "title": "使用字符拆分"
+      }
+    },
+    "splitSeparatorDescription": "输入分隔符号或正则表达式。",
+    "title": "列表排序"
+  },
+  "truncate": {
+    "description": "快速截取列表并仅保留指定数量上限的条目，本地离线即刻处理，适合限制列表长度与精简数据。",
+    "shortDescription": "仅保留列表前指定数量的条目",
+    "title": "截断列表"
+  },
+  "unwrap": {
+    "description": "快速移除每个列表项前后的引号、括号或其他包裹字符，还原干净的纯文本条目，适合清洗结构化数据与提取内容。",
+    "shortDescription": "去除列表项前后的包裹符号",
+    "title": "取消包裹"
+  },
+  "wrap": {
+    "description": "批量为每个列表项的开头和结尾添加指定文本或符号。",
+    "inputTitle": "输入列表",
+    "joinSeparatorDescription": "用于连接输出结果中各列表项的分隔符",
+    "leftTextDescription": "添加到每个条目左侧（开头）的文本",
+    "removeEmptyItems": "移除空项",
+    "resultTitle": "包裹后的列表",
+    "rightTextDescription": "添加到每个条目右侧（结尾）的文本",
+    "shortDescription": "为每个列表项前后添加指定字符",
+    "splitByRegex": "按正则表达式拆分",
+    "splitBySymbol": "按字符拆分",
+    "splitOptions": "拆分选项",
+    "splitSeparatorDescription": "用于拆分输入列表的分隔符",
+    "title": "包裹列表项",
+    "toolInfo": {
+      "description": "批量为列表中每个条目的左右两侧添加指定前缀与后缀。支持分别设置前后文本与空项过滤，非常适合给数据批量加引号、括号、SQL 格式或构建代码数组。",
+      "title": "列表项包裹"
+    },
+    "wrapOptions": "包裹选项"
+  },
+  "chunk": {
+    "deleteEmptyItems": "移除空项",
+    "deleteEmptyItemsDescription": "忽略空白条目并将其从结果中排除。",
+    "description": "将列表按固定大小分割为连续的分组。工具会先拆分输入项，再按顺序分组，支持对不足数量的分组进行补齐，并可使用自定义分隔符与包裹符号格式化输出。",
+    "emptyItemsAndPadding": "空项与补齐",
+    "groupNumberDescription": "每组包含的条目数量",
+    "groupSeparatorDescription": "分组之间使用的分隔符",
+    "groupSizeAndSeparators": "分组大小与输出格式",
+    "inputItemSeparator": "输入项分隔符",
+    "inputTitle": "输入列表",
+    "itemSeparatorDescription": "组内各条目之间使用的分隔符",
+    "leftWrapDescription": "添加在每个分组之前的符号",
+    "padNonFullGroups": "补齐未满分组",
+    "padNonFullGroupsDescription": "当最后一组条目数不足时自动填充补齐。",
+    "paddingCharDescription": "用于补齐未满分组的字符或内容。",
+    "resultTitle": "分组结果",
+    "rightWrapDescription": "添加在每个分组之后的符号",
+    "shortDescription": "将列表按固定大小分组",
+    "splitOperators": {
+      "regex": {
+        "description": "使用正则表达式拆分输入项。",
+        "title": "使用正则拆分"
+      },
+      "symbol": {
+        "description": "使用指定字符拆分输入项。",
+        "title": "使用字符拆分"
+      }
+    },
+    "splitSeparatorDescription": "用于拆分输入项的分隔符或正则表达式。",
+    "title": "列表分组"
+  }
+}

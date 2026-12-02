@@ -1,0 +1,145 @@
+{
+  "comparison": {
+    "description": "对比两个 JSON 对象，快速定位结构与数值上的差异。",
+    "shortDescription": "对比两个 JSON 对象的差异",
+    "title": "对比 JSON"
+  },
+  "escapeJson": {
+    "description": "转义 JSON 中的特殊字符，将其转换为适合安全存储或传输的转义字符串。",
+    "inputTitle": "输入 JSON",
+    "longDescription": "JSON 转义可将 JSON 数据中的特殊字符（如双引号、反斜杠、换行符等）转换为转义序列，同时完整保留原有数据结构，便于安全地存储、传输，或嵌入到其他 JSON 文档、配置文件、数据库和程序源码的字符串中。",
+    "resultTitle": "转义后的 JSON 字符串",
+    "shortDescription": "转义 JSON 中的特殊字符",
+    "title": "转义 JSON",
+    "wrapOutputDescription": "在转义结果首尾添加双引号，直接生成合法的 JSON 字符串。",
+    "wrapOutputTitle": "用双引号包裹输出"
+  },
+  "jsonToCsv": {
+    "delimiterOption": "分隔符",
+    "description": "将 JSON 数据转换为 CSV 格式，支持嵌套对象和数组、自动识别表头，并可自定义分隔符与引号规则，导出结果可直接用 Excel 等电子表格软件打开。",
+    "headerOption": "表头",
+    "inputTitle": "输入 JSON",
+    "options": {
+      "alwaysQuote": {
+        "description": "无论单元格内容如何，一律使用双引号包裹。",
+        "label": "始终加引号"
+      },
+      "autoQuote": {
+        "description": "仅对包含分隔符、双引号或换行符的单元格加引号，保持输出简洁。",
+        "label": "自动（推荐）"
+      },
+      "delimiter": "用于分隔每行各字段的字符（如逗号、分号、制表符）",
+      "header": {
+        "description": "将 JSON 键名作为首行列标题，便于阅读及导入表格软件。",
+        "label": "包含表头行"
+      }
+    },
+    "outputTitle": "输出 CSV",
+    "quotingOption": "字段引号",
+    "shortDescription": "将 JSON 转换为 CSV 格式",
+    "title": "JSON 转 CSV"
+  },
+  "jsonToXml": {
+    "description": "将结构化的 JSON 数据转换为格式规范的 XML 文档。",
+    "inputTitle": "输入 JSON",
+    "options": {
+      "addMetaTagDesc": "在输出 XML 开头添加版本与编码声明标签",
+      "addMetaTagTitle": "添加 XML 声明标签",
+      "indentationTitle": "缩进选项",
+      "metaInfoTitle": "XML 声明信息",
+      "noIdentDesc": "输出不带缩进的紧凑 XML",
+      "noIdentTitle": "无缩进",
+      "useSpaceDesc": "使用空格展示 XML 的层级结构",
+      "useSpaceTitle": "使用空格缩进",
+      "useTabDesc": "使用制表符（Tab）展示 XML 的层级结构",
+      "useTabTitle": "使用制表符缩进"
+    },
+    "outputTitle": "输出 XML",
+    "shortDescription": "将 JSON 转换为 XML 格式",
+    "title": "JSON 转 XML"
+  },
+  "minify": {
+    "description": "移除 JSON 中所有多余的空格、换行与缩进，生成紧凑的单行 JSON。",
+    "inputTitle": "输入 JSON",
+    "resultTitle": "压缩后的 JSON",
+    "shortDescription": "移除多余空白字符以压缩 JSON",
+    "title": "压缩 JSON",
+    "toolInfo": {
+      "description": "JSON 压缩是在保证数据完全合法且结构、数值不变的前提下，移除所有非必需空白字符（如空格、换行符和缩进）的过程。压缩能有效减小数据体积，提升存储与网络传输效率。",
+      "title": "什么是 JSON 压缩？"
+    }
+  },
+  "prettify": {
+    "description": "使用规范的缩进和换行格式化 JSON，提升可读性。",
+    "indentation": "缩进",
+    "inputTitle": "输入 JSON",
+    "resultTitle": "格式化后的 JSON",
+    "shortDescription": "格式化并美化 JSON 代码",
+    "title": "格式化 JSON",
+    "toolInfo": {
+      "description": "按规范的缩进与间距重新排版 JSON 数据，让结构层次清晰直观，更易于阅读和调试。",
+      "title": "格式化 JSON"
+    },
+    "useSpaces": "使用空格",
+    "useSpacesDescription": "使用空格进行缩进",
+    "useTabs": "使用制表符",
+    "useTabsDescription": "使用制表符（Tab）进行缩进"
+  },
+  "sortJson": {
+    "description": "对 JSON 数据进行排序：可按指定键名对对象数组升序或降序排列，或按字母顺序重排 JSON 对象的键名。",
+    "inputTitle": "输入 JSON",
+    "longDescription": "以规范、可控的方式对 JSON 数据进行排序。既可按任意字段对对象数组进行升序或降序排列（适用于用户、商品、日志等列表整理），也可按字母顺序排列 JSON 对象的键名，提升代码可读性与对比一致性。",
+    "options": {
+      "ascending": "升序（A → Z）",
+      "descending": "降序（Z → A）",
+      "keyDescription": "选择作为排序依据的键名",
+      "modeDescription": "选择按键值对数组元素排序，或按字母顺序排列对象键名",
+      "orderDescription": "选择排序顺序",
+      "sortByKey": "按字母排序对象键名",
+      "sortByValue": "按键值排序数组",
+      "title": "排序选项"
+    },
+    "resultTitle": "排序后的 JSON",
+    "shortDescription": "按键值排序 JSON 数组或按字母排序对象键名",
+    "title": "JSON 排序"
+  },
+  "stringify": {
+    "description": "将 JavaScript 对象或数组序列化为 JSON 字符串，便于存储或网络传输。",
+    "inputTitle": "JavaScript 对象 / 数组",
+    "options": {
+      "escapeHtmlDesc": "将 HTML 特殊字符转换为对应的字符实体",
+      "escapeHtmlTitle": "转义 HTML 字符",
+      "indentationTitle": "缩进选项",
+      "optionsTitle": "选项",
+      "useSpaceDesc": "使用空格进行缩进",
+      "useSpaceTitle": "使用空格",
+      "useTabDesc": "使用制表符（Tab）进行缩进",
+      "useTabTitle": "使用制表符"
+    },
+    "resultTitle": "JSON 字符串",
+    "shortDescription": "将对象序列化为 JSON 字符串",
+    "title": "JSON 转字符串",
+    "toolInfo": {
+      "description": "本工具可将 JavaScript 对象和数组序列化为标准 JSON 字符串，支持自定义缩进格式，并提供 HTML 特殊字符转义选项，适合数据持久化、接口传输以及在 HTML 中安全嵌入 JSON 数据。",
+      "title": "什么是 JSON 序列化（Stringify）？"
+    }
+  },
+  "tsvToJson": {
+    "description": "将 TSV（制表符分隔值）表格数据转换为结构化的 JSON 格式。",
+    "shortDescription": "将 TSV 数据转换为 JSON 格式",
+    "title": "TSV 转 JSON"
+  },
+  "validateJson": {
+    "description": "检查 JSON 语法是否有效、格式是否规范。",
+    "inputTitle": "输入 JSON",
+    "invalidJson": "❌ {{error}}",
+    "resultTitle": "校验结果",
+    "shortDescription": "校验 JSON 语法是否正确",
+    "title": "校验 JSON",
+    "toolInfo": {
+      "description": "JSON（JavaScript 对象表示法）是一种轻量级数据交换格式。JSON 校验用于确认数据严格符合 JSON 语法规范，包括：属性名须使用双引号包裹、花括号 {} 与方括号 [] 成对匹配、末尾元素后无多余逗号、对象与数组嵌套正确。本工具可快速定位常见语法错误并给出提示。",
+      "title": "什么是 JSON 校验？"
+    },
+    "validJson": "✅ JSON 格式有效"
+  }
+}

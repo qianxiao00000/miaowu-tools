@@ -1,0 +1,417 @@
+{
+  "changeColors": {
+    "description": "将图片中指定的颜色精准替换为目标颜色。",
+    "shortDescription": "快速替换图片中的指定颜色",
+    "title": "替换图片颜色",
+    "fromColor": {
+      "colorOption": "替换指定颜色",
+      "selectorDescription": "要替换的颜色（源颜色）",
+      "similarityDescription": "源颜色的相似色容差百分比。例如白色设为 10% 时，会同时匹配纯白与相近的浅灰色。",
+      "title": "源颜色",
+      "transparentOption": "替换透明像素"
+    },
+    "inputTitle": "输入图片",
+    "resultTitle": "处理后的图片",
+    "toColor": {
+      "colorOption": "替换为指定颜色",
+      "selectorDescription": "替换后的颜色（目标颜色）",
+      "title": "目标颜色",
+      "transparentOption": "替换为透明"
+    }
+  },
+  "changeOpacity": {
+    "description": "自由调整图片透明度。导入图片后，拖动滑块在 0（完全透明）至 1（完全不透明）之间设定不透明度，即可导出结果。",
+    "shortDescription": "调整图片透明度",
+    "title": "调整图片不透明度",
+    "inputTitle": "输入图片",
+    "resultTitle": "处理后的图片",
+    "options": {
+      "opacitySettings": "不透明度设置",
+      "opacityDescription": "设置 0（完全透明）到 1（完全不透明）之间的不透明度",
+      "solidOpacityTitle": "统一不透明度",
+      "solidOpacityDescription": "为所有像素应用相同的不透明度",
+      "gradientOpacityTitle": "渐变不透明度",
+      "gradientOpacityDescription": "按渐变效果过渡调整不透明度",
+      "gradientType": "渐变类型",
+      "linearOpacity": "线性渐变",
+      "radialOpacity": "径向渐变",
+      "opacityArea": "作用区域",
+      "leftPosition": "左侧偏移",
+      "topPosition": "顶部偏移",
+      "width": "宽度",
+      "height": "高度",
+      "backgroundOptions": "背景选项",
+      "transparentAlpha": "透明通道（Alpha）",
+      "transparentAlphaDescription": "保留透明背景（默认）",
+      "solidColor": "纯色背景",
+      "solidColorDescription": "将图片合成到纯色背景上",
+      "chooseBackgroundColor": "选择背景颜色",
+      "insideOut": "由内向外",
+      "outsideIn": "由外向内",
+      "gradientDirection": "渐变方向"
+    }
+  },
+  "compress": {
+    "compressedSize": "压缩后总大小",
+    "compressionOptions": "压缩选项",
+    "description": "在兼顾画质的前提下缩减单张或多张图片体积。支持批量导入并将结果一键打包为 ZIP 下载。",
+    "failedToCompress": "图片压缩失败，请重试。",
+    "fileSizes": "文件大小",
+    "inputTitle": "输入图片",
+    "maxFileSizeDescription": "单张图片最大输出体积（MB）",
+    "originalSize": "原始总大小",
+    "qualityDescription": "画质百分比（数值越低，文件越小）",
+    "resultTitle": "压缩后的图片",
+    "shortDescription": "单张或批量压缩图片体积",
+    "title": "压缩图片",
+    "compressing": "正在压缩图片...",
+    "someFailedToCompress": "部分图片压缩失败，已自动跳过。"
+  },
+  "compressPng": {
+    "description": "在不改变分辨率的前提下压缩单张或多张 PNG 图片。添加图片后会自动优化调色板并重新编码，严格保留原始宽高尺寸；可在选项中调节画质、限制最大体积，并实时对比压缩前后的大小变化。",
+    "shortDescription": "无损尺寸快速压缩 PNG",
+    "title": "压缩 PNG",
+    "alreadyOptimized": "该 PNG 已小于当前可压缩的最小体积，已保留原文件。",
+    "alreadyOptimizedFiles": "以下文件已达最优体积，未作修改：{{files}}",
+    "colors": "调色板颜色数",
+    "compressedSize": "压缩后大小",
+    "compressing": "正在压缩 PNG...",
+    "compressionOptions": "压缩选项",
+    "dimensions": "分辨率",
+    "dimensionsUnchanged": "（未变化）",
+    "dithering": "色彩抖动",
+    "ditheringDescription": "将色彩误差扩散到相邻像素以减弱渐变色带，文件体积会略有增加",
+    "failed": "PNG 压缩失败，请重试。",
+    "fileSizes": "文件大小",
+    "inputTitle": "输入 PNG",
+    "maxOutputSizeDescription": "最大输出大小（KB）。系统会自动缩减调色板直至满足限制，填 0 表示不限制",
+    "noStatsYet": "导入 PNG 图片后即可查看压缩前后对比",
+    "originalSize": "原始大小",
+    "qualityDescription": "画质百分比（1-100）——数值越低保留颜色越少，文件越小",
+    "resultTitle": "压缩后的 PNG",
+    "someFailed": "以下文件压缩失败：{{files}}",
+    "targetNotReached": "即使使用最小调色板仍无法低于目标体积，已按极限完成压缩。",
+    "targetNotReachedFiles": "以下文件未能降至目标体积：{{files}}，已按极限完成压缩。"
+  },
+  "convertJgpToPng": {
+    "description": "快速将 JPG 图片转换为 PNG 格式，只需在左侧导入 JPG 图片即可。",
+    "shortDescription": "将 JPG 图片转换为 PNG 格式",
+    "title": "JPG 转 PNG"
+  },
+  "createTransparent": {
+    "description": "移除选定的背景颜色，将图片背景变为透明。",
+    "shortDescription": "移除背景色并生成透明 PNG",
+    "title": "制作透明 PNG"
+  },
+  "crop": {
+    "description": "裁剪图片，保留所需画面区域。",
+    "inputTitle": "输入图片",
+    "resultTitle": "裁剪后的图片",
+    "shortDescription": "快速裁剪图片画面",
+    "title": "裁剪图片"
+  },
+  "editor": {
+    "description": "功能完备的图片编辑器，支持裁剪、旋转、标注、调色与添加水印等专业编辑操作。",
+    "shortDescription": "使用专业工具对图片进行深度编辑",
+    "title": "图片编辑器"
+  },
+  "imageToText": {
+    "description": "通过光学字符识别（OCR）从 JPG、PNG 等图片中提取文字。",
+    "shortDescription": "通过 OCR 识别并提取图片中的文字",
+    "title": "图片转文字 (OCR)"
+  },
+  "qrCode": {
+    "description": "为网址、文本、电子邮箱、电话、短信、WiFi、vCard 名片等多种内容生成二维码。",
+    "shortDescription": "为多种数据类型生成自定义二维码",
+    "title": "二维码生成器",
+    "groups": {
+      "details": {
+        "email": {
+          "address": {
+            "description": "电子邮箱地址",
+            "placeholder": "example@example.com"
+          },
+          "body": {
+            "description": "邮件正文（可选）",
+            "placeholder": "输入邮件正文"
+          },
+          "subject": {
+            "description": "邮件主题（可选）",
+            "placeholder": "输入邮件主题"
+          }
+        },
+        "phone": {
+          "description": "电话号码",
+          "placeholder": "+86 13800138000"
+        },
+        "sms": {
+          "message": {
+            "description": "短信内容（可选）",
+            "placeholder": "输入短信内容"
+          },
+          "number": {
+            "description": "电话号码",
+            "placeholder": "+86 13800138000"
+          }
+        },
+        "text": {
+          "description": "文本内容",
+          "placeholder": "输入要编码的文本"
+        },
+        "title": "{{type}}详情",
+        "url": {
+          "description": "网址链接",
+          "placeholder": "https://example.com"
+        },
+        "vcard": {
+          "address": {
+            "description": "地址",
+            "placeholder": "某某市某某区某某路 123 号"
+          },
+          "company": {
+            "description": "公司（可选）",
+            "placeholder": "公司名称"
+          },
+          "email": {
+            "description": "电子邮箱",
+            "placeholder": "name@example.com"
+          },
+          "name": {
+            "description": "姓名",
+            "placeholder": "张三"
+          },
+          "phone": {
+            "description": "电话",
+            "placeholder": "+86 13800138000"
+          },
+          "title": {
+            "description": "职位（可选）",
+            "placeholder": "软件工程师"
+          },
+          "website": {
+            "description": "个人网站（可选）",
+            "placeholder": "https://example.com"
+          }
+        },
+        "wifi": {
+          "encryption": {
+            "label": "加密方式",
+            "options": {
+              "none": "无加密",
+              "wep": "WEP",
+              "wpa": "WPA/WPA2"
+            }
+          },
+          "password": {
+            "description": "密码",
+            "placeholder": "输入 WiFi 密码"
+          },
+          "ssid": {
+            "description": "网络名称（SSID）",
+            "placeholder": "输入 WiFi 名称"
+          }
+        }
+      },
+      "settings": {
+        "bgColor": "背景颜色",
+        "correctionLevel": {
+          "helperText": "容错级别越高，二维码抗遮挡与破损能力越强，但可容纳的数据量越少",
+          "label": "容错级别",
+          "options": {
+            "h": "H（约 30%）",
+            "l": "L（约 7%）",
+            "m": "M（约 15%）",
+            "q": "Q（约 25%）"
+          }
+        },
+        "fgColor": "前景颜色",
+        "size": {
+          "description": "尺寸（像素，100-1000）"
+        },
+        "title": "二维码设置"
+      },
+      "type": {
+        "label": "选择二维码类型",
+        "options": {
+          "email": "电子邮箱",
+          "phone": "电话",
+          "sms": "短信",
+          "text": "纯文本",
+          "url": "网址",
+          "vcard": "vCard 名片",
+          "wifi": "WiFi"
+        },
+        "title": "二维码类型"
+      }
+    },
+    "longDescription": "支持为网址、纯文本、电子邮箱、电话、短信、WiFi 及 vCard 联系人名片生成二维码，可自由定制尺寸、前景与背景颜色以及容错级别。",
+    "options": {
+      "address": "地址",
+      "company": "公司（可选）",
+      "email": "电子邮箱",
+      "emailBody": "邮件正文（可选）",
+      "emailSubject": "邮件主题（可选）",
+      "encryptionType": "加密方式",
+      "fullName": "姓名",
+      "job": "职位（可选）",
+      "message": "短信内容（可选）",
+      "name": "名称",
+      "password": "密码",
+      "phone": "电话号码",
+      "qrType": "选择二维码类型",
+      "size": "尺寸（像素，100-1000）",
+      "ssid": "网络名称（SSID）",
+      "text": "文本内容",
+      "url": "网址链接",
+      "website": "网站（可选）"
+    },
+    "result": {
+      "title": "生成的二维码"
+    },
+    "resultOutput": "生成的二维码"
+  },
+  "removeBackground": {
+    "description": "自动抠图移除背景，保留透明背景的主体画面。",
+    "shortDescription": "自动移除图片背景",
+    "title": "移除图片背景"
+  },
+  "resize": {
+    "description": "按像素尺寸或缩放百分比调整单张及多张图片大小。支持锁定宽高比自动换算另一边尺寸，并可单独下载或打包为 ZIP 导出。",
+    "dimensionType": "基准维度",
+    "heightDescription": "高度（像素）",
+    "inputTitle": "输入图片",
+    "maintainAspectRatio": "保持宽高比",
+    "maintainAspectRatioDescription": "缩放时锁定图片原始宽高比",
+    "percentage": "缩放比例",
+    "percentageDescription": "相对原图的百分比（例如 50 表示缩小一半，200 表示放大两倍）",
+    "resizeByPercentage": "按百分比缩放",
+    "resizeByPercentageDescription": "按原图尺寸的指定百分比进行缩放",
+    "resizeByPixels": "按像素调整",
+    "resizeByPixelsDescription": "通过指定具体像素宽高调整尺寸",
+    "resizeMethod": "调整方式",
+    "resultTitle": "调整后的图片",
+    "setHeight": "按高度计算",
+    "setHeightDescription": "指定高度（像素），按宽高比自动计算宽度",
+    "setWidth": "按宽度计算",
+    "setWidthDescription": "指定宽度（像素），按宽高比自动计算高度",
+    "shortDescription": "单张或批量调整图片尺寸",
+    "title": "调整图片大小",
+    "toolInfo": {
+      "description": "支持单张或批量调整 JPG、PNG、SVG、GIF 等图片的尺寸。可按精确像素或百分比缩放，并支持锁定原始宽高比；批量处理时结果会自动打包为 ZIP 文件方便下载。",
+      "title": "调整图片大小"
+    },
+    "widthDescription": "宽度（像素）"
+  },
+  "rotate": {
+    "description": "按预设或自定义角度旋转图片。",
+    "shortDescription": "按指定角度旋转图片",
+    "title": "旋转图片",
+    "inputTitle": "输入图片",
+    "options": {
+      "angle": "旋转角度",
+      "customDesc": "输入任意自定义旋转角度（度）",
+      "customTitle": "自定义角度",
+      "method": "旋转方式",
+      "presetDesc": "选择常用预设角度（度）快速旋转",
+      "presetTitle": "预设角度"
+    },
+    "resultTitle": "旋转后的图片"
+  },
+  "split": {
+    "description": "按所选纸张尺寸与页边距，将地图或超大图分页拆分为多页 PDF。可设定打印网格的像素比例与格数，确保实际打印尺寸精准无误。",
+    "inputTitle": "输入图片",
+    "loadingText": "正在处理，请稍候...",
+    "pageParameters": {
+      "padding": {
+        "description": "每页四周预留的内边距（按所选单位计算）",
+        "label": "页边距"
+      },
+      "selectPageFormat": "选择纸张规格",
+      "title": "页面参数"
+    },
+    "resultTitle": "拆分后的 PDF",
+    "scaleParameters": {
+      "pxPerSquareQuantity": {
+        "description": "原图中对应方格数所占的像素数（横向或纵向）",
+        "label": "方格组像素数"
+      },
+      "squareQuantity": {
+        "description": "用于标定比例的方格数量（横向或纵向）",
+        "label": "方格数量"
+      },
+      "title": "缩放比例参数",
+      "unitsPerOneSquare": {
+        "description": "单个方格在所选单位下的实际打印尺寸",
+        "label": "单格物理尺寸"
+      }
+    },
+    "shortDescription": "将大图分页拆分为可打印的多页 PDF",
+    "title": "图片分页拆分",
+    "units": {
+      "options": {
+        "in": "英寸 (in)",
+        "mm": "毫米 (mm)",
+        "pt": "磅 (pt)"
+      },
+      "select": "选择计量单位",
+      "title": "单位"
+    }
+  },
+  "watermark": {
+    "description": "为单张或多张图片批量添加文字水印，支持以文件名或自定义内容作为水印。",
+    "failedToProcess": "部分或全部图片添加水印失败，请重试。",
+    "inputTitle": "输入图片",
+    "options": {
+      "color": "水印颜色",
+      "customStringWatermarkDesc": "为所有图片应用统一的自定义文字水印",
+      "customStringWatermarkTitle": "自定义文本",
+      "filenameWatermarkDesc": "自动使用每张图片的文件名作为水印",
+      "filenameWatermarkTitle": "使用文件名",
+      "fontSize": "字体大小",
+      "opacity": "不透明度",
+      "position": {
+        "bottomLeft": "左下角",
+        "bottomRight": "右下角",
+        "center": "居中",
+        "topLeft": "左上角",
+        "topRight": "右上角"
+      },
+      "positionTitle": "水印位置",
+      "styleTitle": "水印样式",
+      "watermark": "水印内容",
+      "watermarkTitle": "水印来源"
+    },
+    "outputTitle": "添加水印后的图片",
+    "shortDescription": "为图片批量添加文字水印",
+    "title": "图片添加水印",
+    "toolInfo": {
+      "longDescription": "支持为单张或多张图片快速添加自定义文字水印。既可自动读取每张图片的文件名作为标识，也可批量叠加统一的品牌或版权文字，并支持自由调节字号、不透明度、颜色和位置，同时保持原图画质。",
+      "title": "关于图片添加水印"
+    }
+  },
+  "docScanner": {
+    "title": "拍照转扫描件",
+    "description": "一键去除拍照阴影、漂白纸底并锐化文字，轻松把手机文档照片变成扫描件或 A4 PDF。",
+    "shortDescription": "去阴影漂白纸底，导出 PNG 或 PDF"
+  },
+  "privacyMosaic": {
+    "title": "隐私打码",
+    "description": "本地离线涂抹马赛克遮挡敏感信息，并一键铺满自定义斜向防盗水印，隐私更安心。",
+    "shortDescription": "涂抹马赛克遮挡与防盗水印"
+  },
+  "idPhotoHelper": {
+    "title": "证件照处理",
+    "description": "内置一寸、二寸等常用证件照预设，支持一键换红蓝白底并精准压缩到指定 KB 以内。",
+    "shortDescription": "尺寸裁切 · 换底色 · 限制 KB"
+  },
+  "imageStitch": {
+    "title": "长图拼接",
+    "description": "将多张聊天截图或图片按竖向或横向无缝拼接为一张高清长图，支持排序与间距调节。",
+    "shortDescription": "多张截图竖向或横向无缝拼接"
+  },
+  "imageConverter": {
+    "title": "图片格式互转",
+    "description": "支持单张或多张图片在 JPG、PNG、WebP、BMP、ICO 之间自由批量互转并打包下载。",
+    "shortDescription": "JPG · PNG · WebP · BMP · ICO 批量转"
+  }
+}

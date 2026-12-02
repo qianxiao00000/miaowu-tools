@@ -1,0 +1,125 @@
+{
+  "changeCsvSeparator": {
+    "description": "修改 CSV 文件中的字段分隔符，支持在逗号、分号、制表符或自定义分隔符之间自由转换。",
+    "shortDescription": "修改 CSV 文件分隔符",
+    "title": "修改 CSV 分隔符"
+  },
+  "csvRowsToColumns": {
+    "description": "将 CSV（逗号分隔值）文件的行转换为列：逐行提取水平数据，旋转 90 度后以垂直列的形式按逗号分隔输出。支持自动补全缺失字段，并可过滤空行和指定符号开头的注释行。",
+    "longDescription": "本工具可将 CSV（逗号分隔值）数据的行转换为列。例如，输入包含 6 行的 CSV 数据，输出将变为 6 列，原每行中的元素将按从上到下的顺序纵向排列。规范的 CSV 文件每行字段数一致；若存在缺失字段，可通过选项自动修补——用空值填充，或替换为自定义占位符（如 \"missing\"、\"?\" 或 \"x\"）。转换过程中还可自动清理空行与注释行，只需在选项中指定行首注释符号（通常为 \"#\" 或 \"//\"）即可。",
+    "shortDescription": "将 CSV 行转换为列",
+    "title": "CSV 行转列"
+  },
+  "csvToJson": {
+    "columnSeparator": "列分隔符（如 , ; \\t）",
+    "commentSymbol": "注释符号（如 #）",
+    "conversionOptions": "转换选项",
+    "description": "将 CSV 数据转换为 JSON 格式，支持自定义分隔符、引号与输出格式，同时支持表头识别、注释过滤及动态类型转换。",
+    "dynamicTypes": "动态类型",
+    "dynamicTypesDescription": "自动将数字和布尔值转换为对应类型",
+    "error": "错误",
+    "errorParsing": "解析 CSV 失败：{{error}}",
+    "fieldQuote": "字段引号（如 \"）",
+    "inputCsvFormat": "输入 CSV 格式",
+    "inputTitle": "输入 CSV",
+    "invalidCsvFormat": "无效的 CSV 格式",
+    "resultTitle": "输出 JSON",
+    "shortDescription": "将 CSV 数据转换为 JSON 格式",
+    "skipEmptyLines": "跳过空行",
+    "skipEmptyLinesDescription": "忽略输入 CSV 中的空行",
+    "title": "CSV 转 JSON",
+    "toolInfo": {
+      "description": "将逗号分隔值（CSV）数据转换为 JSON 数据结构。支持多种 CSV 格式，可自定义分隔符、引号和注释符号，并支持将首行作为表头、跳过空行以及自动识别数字和布尔值。生成的 JSON 可直接用于数据迁移、备份或导入其他应用。",
+      "title": "什么是 CSV 转 JSON 转换器？"
+    },
+    "useHeaders": "使用表头",
+    "useHeadersDescription": "将第一行作为列标题"
+  },
+  "csvToTsv": {
+    "description": "导入或粘贴 CSV 数据即可自动转换为 TSV 格式。可在选项中自定义输入 CSV 的字段分隔符、引号和注释符号，并设置是否跳过空行及保留列标题。",
+    "longDescription": "本工具可将逗号分隔值（CSV）数据转换为制表符分隔值（TSV）数据。CSV 与 TSV 均为常用的表格数据存储格式，区别在于字段分隔符不同——CSV 使用逗号（,）分隔，而 TSV 使用制表符（Tab）分隔，更适合处理内容本身包含逗号的文本数据。",
+    "shortDescription": "将 CSV 数据转换为 TSV 格式",
+    "title": "CSV 转 TSV"
+  },
+  "csvToXml": {
+    "description": "将 CSV 数据转换为 XML 格式，支持自定义解析与输出选项。",
+    "shortDescription": "将 CSV 数据转换为 XML 格式",
+    "title": "CSV 转 XML"
+  },
+  "csvToYaml": {
+    "description": "导入或粘贴 CSV 数据即可自动转换为 YAML 格式。可在选项中自定义字段分隔符、引号和注释符号，并选择输出 YAML 时是否保留 CSV 表头。",
+    "longDescription": "本工具可将 CSV（逗号分隔值）数据转换为 YAML 格式。CSV 是简洁的二维表格格式，而 YAML 作为 JSON 的超集，具有更强的可读性，支持列表、映射和嵌套对象。支持多种 CSV 输入格式（逗号、分号、竖线或自定义分隔符），可配置字段包裹引号（默认为双引号）以及注释行起始符号以自动过滤冗余行。支持两种转换模式：将每行转换为 YAML 列表，或提取首行作为表头生成键值对形式的 YAML 对象，并可自定义缩进空格数。如需反向转换，可使用“YAML 转 CSV”工具。",
+    "shortDescription": "快速将 CSV 数据转换为 YAML 格式",
+    "title": "CSV 转 YAML"
+  },
+  "findIncompleteCsvRecords": {
+    "checkingOptions": "检查选项",
+    "commentCharacterDescription": "设置注释行的起始字符，以此字符开头的行将被跳过。",
+    "csvInputOptions": "CSV 输入选项",
+    "csvSeparatorDescription": "设置用于分隔 CSV 各列的字符。",
+    "deleteLinesWithNoData": "删除空行",
+    "deleteLinesWithNoDataDescription": "自动移除输入 CSV 中的空行。",
+    "description": "导入或粘贴 CSV 数据，自动检测是否存在缺失字段的行或列。支持自定义分隔符、引号和注释符号，并可开启空值检查、跳过空行及限制输出的提示条数。",
+    "findEmptyValues": "检测空值",
+    "findEmptyValuesDescription": "提示内容为空的 CSV 字段（区别于缺少列，指列存在但内容为空的字段）。",
+    "inputTitle": "输入 CSV",
+    "limitNumberOfMessages": "限制提示条数",
+    "messageLimitDescription": "设置结果中最多显示的提示信息条数。",
+    "quoteCharacterDescription": "设置用于包裹 CSV 字段的引号字符。",
+    "resultTitle": "检测结果",
+    "shortDescription": "快速查找 CSV 中缺失字段的行和列",
+    "title": "查找不完整的 CSV 记录",
+    "toolInfo": {
+      "title": "什么是{{title}}？"
+    }
+  },
+  "insertCsvColumns": {
+    "appendColumns": "在末尾追加列",
+    "commentCharacterDescription": "设置注释行的起始字符，以此字符开头的行将被跳过。",
+    "csvOptions": "CSV 选项",
+    "csvSeparator": "CSV 分隔符",
+    "csvToInsert": "待插入的 CSV 列",
+    "csvToInsertDescription": "输入要插入到 CSV 中的一列或多列数据，其列分隔符须与原始 CSV 保持一致。注：空行将被忽略。",
+    "customFillDescription": "当原始 CSV 存在缺失字段时，选择用空字段或自定义值补齐，以生成格式规范的 CSV。",
+    "customFillValueDescription": "用于补齐缺失字段的自定义内容（仅在上方选择“用自定义值填充”时生效）。",
+    "customPosition": "自定义位置",
+    "customPositionOptionsDescription": "选择在 CSV 中定位插入列的方式。",
+    "description": "在 CSV 数据的指定位置插入新列。",
+    "fillWithCustomValues": "用自定义值填充",
+    "fillWithEmptyValues": "用空值填充",
+    "headerName": "表头名称",
+    "headerNameDescription": "指定要在哪一列标题之后插入新列。",
+    "inputTitle": "输入 CSV",
+    "insertingPositionDescription": "指定新列在 CSV 中的插入位置。",
+    "position": "插入位置",
+    "positionOptions": "位置选项",
+    "prependColumns": "在开头插入列",
+    "quoteCharDescription": "设置用于包裹 CSV 字段的引号字符。",
+    "resultTitle": "输出 CSV",
+    "rowNumberDescription": "指定要在第几列之后插入新列（列号）。",
+    "separatorDescription": "设置用于分隔 CSV 各列的字符。",
+    "shortDescription": "在 CSV 数据的任意位置快速插入一列或多列",
+    "title": "插入 CSV 列",
+    "toolInfo": {
+      "description": "可在 CSV 数据的指定位置插入新列，支持在开头插入、末尾追加，或按表头名称、列号插入到自定义位置。",
+      "title": "插入 CSV 列"
+    }
+  },
+  "swapCsvColumns": {
+    "description": "导入或粘贴 CSV 数据并指定需要交换的列，即可自动互换对应列的位置。支持按列号或表头名称指定目标列，并可修补不完整记录、过滤空行及注释行。",
+    "longDescription": "通过互换列的位置重新组织 CSV 数据，将常用或关联字段放在相邻或靠前位置，便于数据对比与编辑。例如将第一列与最后一列互换，或交换第二列与第三列。可在选项中按列位置（列号）或表头名称灵活指定需要交换的列。",
+    "shortDescription": "互换或重排 CSV 列顺序",
+    "title": "交换 CSV 列"
+  },
+  "transposeCsv": {
+    "description": "导入或粘贴 CSV 数据即可一键完成行列转置。支持按指定注释符号移除注释行，并在存在缺失字段时用空值或自定义字符自动补齐。",
+    "longDescription": "将 CSV 数据视为二维矩阵，沿主对角线翻转所有元素，使原来的行变为列、列变为行。例如 4 列 3 行的 CSV 转置后将变为 3 列 4 行。转换过程中可自动清理空行及以指定注释符开头的注释行；若存在字段缺失，还可在选项中设置使用空字段或自定义内容进行补全。",
+    "shortDescription": "快速转置 CSV 行列",
+    "title": "转置 CSV"
+  },
+  "tsvToJson": {
+    "description": "将 TSV（制表符分隔值）表格数据转换为结构化的 JSON 格式。",
+    "shortDescription": "将 TSV 数据转换为 JSON 格式",
+    "title": "TSV 转 JSON"
+  }
+}

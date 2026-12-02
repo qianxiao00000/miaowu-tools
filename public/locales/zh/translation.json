@@ -1,0 +1,275 @@
+{
+  "audio": {
+    "changeSpeed": {
+      "description": "调整音频文件的播放速度，支持在保持音调不变的情况下自由加速或减速。",
+      "name": "调整音频倍速",
+      "shortDescription": "调整音频文件的播放速度"
+    },
+    "extractAudio": {
+      "description": "从视频文件中提取音轨，并另存为 AAC、MP3 或 WAV 等独立音频文件。",
+      "name": "提取音频",
+      "shortDescription": "从 MP4、MOV 等视频中提取 AAC、MP3 或 WAV 音频"
+    }
+  },
+  "baseFileInput": {
+    "copyFailed": "复制失败：{{error}}",
+    "dropFileHere": "将 {{type}} 拖放到此处",
+    "fileCopied": "文件已复制",
+    "selectFileDescription": "点击选择本地 {{type}}，按 Ctrl+V 粘贴剪贴板中的 {{type}}，或直接将文件拖放到此处"
+  },
+  "categories": {
+    "audio": {
+      "description": "实用的音频处理工具，支持从视频提取音频、调整播放倍速、合并多个音频文件等。",
+      "title": "音频工具"
+    },
+    "converters": {
+      "title": "文档转换",
+      "description": "Word、PPT、Excel、PDF、Markdown、HTML、TXT、字幕与图片音频离线一站式互转。"
+    },
+    "csv": {
+      "description": "高效的 CSV 处理工具，支持格式转换、数据整理、结构校验与批量处理。",
+      "title": "CSV 工具"
+    },
+    "gif": {
+      "description": "便捷的 GIF 动图工具，支持制作透明 GIF、提取画帧、添加文字、裁剪、旋转及倒放等。",
+      "title": "GIF 工具"
+    },
+    "image-generic": {
+      "title": "图片证件",
+      "description": "拍照变扫描件、敏感打码加水印、证件照换底限体积、长图拼接、格式互转、压缩裁剪与去背景。"
+    },
+    "json": {
+      "title": "数据表格",
+      "description": "JSON 格式化校验对比、CSV 表格清洗与转换、XML 格式化校验等数据处理工具。"
+    },
+    "list": {
+      "description": "丰富的列表处理工具，支持排序、反转、随机打乱、去重、查找重复项及更换分隔符等。",
+      "title": "列表工具"
+    },
+    "number": {
+      "description": "实用的数字处理工具，支持生成数列、数字与文字互转、排序、四舍五入及因数分解等。",
+      "title": "数字工具"
+    },
+    "pdf": {
+      "title": "PDF 专享",
+      "description": "合并、拆分、压缩、加密、防盗水印、可视化删页重排与多图发票排版合并 A4 PDF。"
+    },
+    "png": {
+      "description": "专用的 PNG 图片工具，支持转 JPG、制作透明底、更换颜色、裁剪、旋转及缩放等。",
+      "title": "PNG 工具"
+    },
+    "seeAll": "查看全部 {{title}}",
+    "string": {
+      "title": "文本整理",
+      "description": "PDF 复制去断行排版清洗、文本对比、查找替换、去重统计、密码生成、编解码与列表整理。"
+    },
+    "time": {
+      "title": "效率换算",
+      "description": "本地批量文件重命名、日期间隔、时间戳、Cron 表达式、存储单位换算与计算器。"
+    },
+    "try": "快速体验 {{title}}",
+    "video": {
+      "title": "音视频",
+      "description": "视频截取压缩裁剪、视频转 GIF、多图合成 GIF，以及音频提取、截取、合并与倍速调整。"
+    },
+    "xml": {
+      "description": "实用的 XML 数据工具，支持浏览查看、代码美化与格式校验等。",
+      "title": "XML 工具"
+    }
+  },
+  "csv": {
+    "findIncompleteCsvRecords": {
+      "description": "导入本地 CSV 文件后，工具会自动检查所有行或列是否存在缺失值。可在选项中自定义输入格式（分隔符、引号与注释符），还支持开启空值检查、跳过空行以及限制输出的错误提示条数。",
+      "name": "查找不完整的 CSV 记录",
+      "shortDescription": "快速排查 CSV 中缺失数值的行与列"
+    }
+  },
+  "hero": {
+    "brand": "喵呜工具",
+    "description": "图片、PDF、音视频、文本与数据全套离线小工具，本地秒开处理，无广告更安心。",
+    "examples": {
+      "calculateNumberSum": "计算数字总和",
+      "changeGifSpeed": "调整 GIF 速度",
+      "compressPng": "压缩 PNG",
+      "createTransparentImage": "制作透明图片",
+      "prettifyJson": "美化 JSON",
+      "sortList": "列表排序",
+      "splitPdf": "拆分 PDF",
+      "splitText": "拆分文本",
+      "trimVideo": "裁剪视频"
+    },
+    "search": {
+      "noResult": "没找到匹配的工具，试试换个关键词吧",
+      "placeholder": "搜索任意工具，或直接把文件拖进窗口..."
+    },
+    "title": "轻松搞定日常小事 ·"
+  },
+  "inputFooter": {
+    "clear": "清空",
+    "copyToClipboard": "复制到剪贴板",
+    "importFromFile": "从文件导入"
+  },
+  "list": {
+    "group": {
+      "description": "快速将列表项按逻辑分组，本地离线即刻处理。输入列表并设置分组条件，即可轻松完成数据分类、信息整理与结构化分组，支持自定义分隔符与多种分组方式。",
+      "name": "列表分组",
+      "shortDescription": "按指定条件将列表项分组"
+    },
+    "reverse": {
+      "description": "一键倒序排列所有列表项，本地离线即刻处理。支持任意符号分隔输入项，也可为反转后的结果自定义新的分隔符。",
+      "name": "反转列表",
+      "shortDescription": "快速反转列表顺序"
+    },
+    "sort": {
+      "description": "快速对列表项进行升序或降序排列，支持按字母顺序、数值大小或文本长度排序。还可同时去重、移除空项、清除首尾空格，并支持使用任意符号或正则表达式拆分输入项及自定义输出分隔符。",
+      "name": "列表排序",
+      "shortDescription": "快速对列表进行排序"
+    }
+  },
+  "navbar": {
+    "buyMeACoffee": "请我喝杯咖啡",
+    "hireMe": "联系合作",
+    "home": "首页",
+    "tools": "工具",
+    "helpTranslate": "协助翻译"
+  },
+  "number": {
+    "generate": {
+      "description": "快速生成一组整数序列，本地离线即刻处理。只需在下方选项中设定起始数字、递增步长和生成总数，即可一键输出对应数量的整数列表。",
+      "name": "生成数字序列",
+      "shortDescription": "快速生成指定规则的整数序列"
+    },
+    "sum": {
+      "description": "快速计算一组数字的总和，本地离线即刻处理。输入的数字可用任意符号分隔，也支持自定义输出结果的分隔符。",
+      "name": "数字求和",
+      "shortDescription": "快速计算一组数字的总和"
+    }
+  },
+  "numericInputWithUnit": {
+    "unit": "单位"
+  },
+  "pdf": {
+    "compressPdf": {
+      "description": "基于 Ghostscript 引擎在保证清晰度的前提下大幅减小 PDF 文件体积，本地离线处理更安全。",
+      "name": "压缩 PDF",
+      "shortDescription": "本地安全压缩 PDF 文件体积"
+    },
+    "mergePdf": {
+      "description": "将多个 PDF 文件按顺序合并为一个完整文档。",
+      "name": "合并 PDF",
+      "shortDescription": "将多个 PDF 文件合并为一个文档"
+    },
+    "pdfToEpub": {
+      "description": "将 PDF 文档转换为 EPUB 电子书格式，获得更好的电子阅读器排版体验。",
+      "name": "PDF 转 EPUB",
+      "shortDescription": "将 PDF 文件转换为 EPUB 电子书格式"
+    },
+    "protectPdf": {
+      "description": "本地离线为 PDF 文件添加密码保护，防止未授权查看，文件不上传更安心。",
+      "name": "加密 PDF",
+      "shortDescription": "为 PDF 文件添加密码保护"
+    },
+    "splitPdf": {
+      "description": "输入页码或页码范围（例如 1,5-8），快速从 PDF 文件中提取所需页面。",
+      "name": "拆分 PDF",
+      "shortDescription": "按页码从 PDF 中提取指定页面"
+    }
+  },
+  "resultFooter": {
+    "copy": "复制到剪贴板",
+    "download": "保存文件"
+  },
+  "string": {
+    "createPalindrome": {
+      "description": "快速将任意文本生成正反读完全一致的回文内容，本地离线即刻处理。适合文字游戏、对称文本排版或语言学趣味探索。",
+      "name": "生成回文",
+      "shortDescription": "将文本转换为正反读相同的回文"
+    },
+    "palindrome": {
+      "description": "即时检测文本正反读是否一致，支持多种分隔符与多词回文判断，适合字谜游戏、文本分析及对称结构校验。",
+      "name": "回文检测",
+      "shortDescription": "检测文本正读和倒读是否一致"
+    },
+    "repeat": {
+      "description": "将指定文本按设定次数快速重复输出，并支持自定义每份之间的分隔符。",
+      "name": "重复文本",
+      "shortDescription": "按指定次数重复生成文本"
+    },
+    "reverse": {
+      "description": "输入任意文本即可逐字符快速倒序反转，完整保留空格与特殊符号，适合制作镜像文字、分析回文或趣味文本排版。",
+      "name": "反转文本",
+      "shortDescription": "逐字符反转任意文本"
+    },
+    "toMorse": {
+      "description": "快速将文本转换为标准摩尔斯电码，本地离线秒出结果。只需在左侧输入文本，右侧即可即时生成对应电码。",
+      "name": "文本转摩尔斯电码",
+      "shortDescription": "快速将文本编码为摩尔斯电码"
+    },
+    "uppercase": {
+      "description": "一键将文本中的英文字母全部转换为大写，同时保留原有排版与特殊符号，适合标题排版、重点强调与格式规范化。",
+      "name": "转为大写",
+      "shortDescription": "将文本中的字母全部转为大写"
+    }
+  },
+  "toolExamples": {
+    "subtitle": "点击快速体验！",
+    "title": "{{title}} 示例"
+  },
+  "toolFileResult": {
+    "copied": "文件已复制",
+    "copyFailed": "复制失败：{{error}}",
+    "loading": "正在处理中，请稍候...",
+    "result": "结果"
+  },
+  "toolHeader": {
+    "seeExamples": "查看示例"
+  },
+  "toolLayout": {
+    "allToolsTitle": "全部 {{type}}"
+  },
+  "toolMultiFileResult": {
+    "copied": "文件已复制",
+    "copyFailed": "复制失败：{{error}}",
+    "loading": "正在处理中，请稍候...",
+    "result": "结果"
+  },
+  "toolMultipleInput": {
+    "deleteFile": "移除文件",
+    "inputTitle": "输入 {{type}}",
+    "noFilesSelected": "未选择任何文件",
+    "dropFilesHere": "将文件拖放到此处",
+    "invalidFileType": "不支持的文件格式，请选择受支持的文件类型。",
+    "selectFilesDescription": "点击选择本地文件，或直接将文件拖放到此处"
+  },
+  "toolOptions": {
+    "title": "工具选项"
+  },
+  "toolTextInput": {
+    "copied": "文本已复制",
+    "copyFailed": "复制失败：{{error}}",
+    "input": "输入文本",
+    "placeholder": "在此输入或粘贴文本..."
+  },
+  "toolTextResult": {
+    "copied": "文本已复制",
+    "copyFailed": "复制失败：{{error}}",
+    "loading": "正在处理中，请稍候...",
+    "result": "结果"
+  },
+  "toolsByCategory": {
+    "noResultsDescription": "请尝试更换关键词或调整筛选条件",
+    "noResultsTitle": "未找到匹配的工具"
+  },
+  "userTypes": {
+    "developers": "开发者",
+    "generalUsers": "普通用户"
+  },
+  "converters": {
+    "audioconverter": {
+      "description": "在不同音频格式之间自由转换音频文件。",
+      "longDescription": "轻松将音频文件从一种格式转换为另一种格式，内置多种主流音频格式支持，本地离线流畅转换。",
+      "shortDescription": "支持多种常见音频格式互转",
+      "title": "音频格式转换"
+    }
+  }
+}

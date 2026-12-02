@@ -1,0 +1,41 @@
+# 构建与打包产物
+dist
+dist-ssr
+/build
+/release
+*.zip
+*.7z
+*.exe
+*.blockmap
+
+# 依赖目录
+/node_modules
+/.pnp
+.pnp.js
+
+# 测试与报告
+/coverage
+/test-results
+/playwright-report
+
+# 本地环境与密钥
+*.local
+.env
+.env.*
+*.pem
+
+# 编辑器与系统文件
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.vercel
+.aider*
+.qodo
+error.txt
+
+# 日志
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

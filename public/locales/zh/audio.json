@@ -1,0 +1,70 @@
+{
+  "changeSpeed": {
+    "description": "调节音频播放速度，在加快或放慢节奏的同时保持原有音调不变。",
+    "inputTitle": "输入音频",
+    "newAudioSpeed": "播放倍速",
+    "outputFormat": "输出格式",
+    "resultTitle": "调速后的音频",
+    "settingSpeed": "正在调整倍速...",
+    "shortDescription": "在保持音调不变的前提下调节音频倍速",
+    "speedDescription": "倍速倍率（例如 2 表示 2 倍速播放）",
+    "title": "音频变速"
+  },
+  "extractAudio": {
+    "description": "从视频文件中快速提取音频轨道。",
+    "extractingAudio": "正在提取音频...",
+    "inputTitle": "输入视频",
+    "outputFormat": "输出格式",
+    "outputFormatDescription": "选择导出音频的文件格式",
+    "resultTitle": "提取的音频",
+    "shortDescription": "从 MP4、MOV 等视频中提取 AAC、MP3 或 WAV 音频",
+    "title": "提取视频音频",
+    "toolInfo": {
+      "description": "从视频文件中分离并导出独立音轨，支持输出为 AAC、MP3、WAV 等常用格式。",
+      "title": "关于{{title}}"
+    }
+  },
+  "mergeAudio": {
+    "description": "将多个音频文件按顺序首尾拼接为一个完整音频。",
+    "inputTitle": "输入音频",
+    "longDescription": "按导入顺序将多段音频无缝拼接为单个文件，适合合并播客片段、串联音乐曲目或整理录音素材，支持 MP3、AAC、WAV 等格式。",
+    "outputFormat": "输出格式",
+    "resultTitle": "合并后的音频",
+    "shortDescription": "将多个音频按顺序合并为一个文件（MP3、AAC、WAV）",
+    "title": "合并音频",
+    "toolInfo": {
+      "title": "关于{{title}}"
+    }
+  },
+  "trim": {
+    "description": "以毫秒级精度设定起止时间，精准截取所需音频片段。",
+    "endTime": "结束时间",
+    "endTimeDescription": "结束时间格式为 HH:MM:SS.mmm（例如 00:01:30.450）",
+    "inputTitle": "输入音频",
+    "longDescription": "支持亚秒级精度截取音频片段，轻松裁剪冗余前后段、提取精彩片段或制作铃声。兼容 MP3、AAC、WAV 等常见格式，适合播客后期与日常音频剪辑。",
+    "outputFormat": "输出格式",
+    "resultTitle": "截取后的音频",
+    "shortDescription": "按毫秒级起止时间精准截取音频片段（MP3、AAC、WAV）",
+    "startTime": "开始时间",
+    "startTimeDescription": "开始时间格式为 HH:MM:SS.mmm（例如 00:00:30.820）",
+    "timeSettings": "时间区间",
+    "title": "截取音频",
+    "toolInfo": {
+      "title": "关于{{title}}",
+      "longDescription": "支持亚秒级精度截取音频片段，轻松裁剪冗余前后段、提取精彩片段或制作短音频。兼容 MP3、AAC、WAV 等常见格式，满足播客剪辑、音乐制作等各类需求。"
+    }
+  },
+  "loop": {
+    "description": "将原音频按指定次数重复拼接，生成循环音频文件。",
+    "inputTitle": "输入音频",
+    "loops": "循环设置",
+    "numberOfLoops": "循环次数",
+    "resultTitle": "循环后的音频",
+    "shortDescription": "按指定次数生成循环音频",
+    "title": "循环音频",
+    "toolInfo": {
+      "description": "按设定的循环次数将原音频连续重复拼接，快速生成循环播放的音频文件。",
+      "title": "关于{{title}}"
+    }
+  }
+}

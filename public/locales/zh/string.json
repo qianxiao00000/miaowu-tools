@@ -1,0 +1,428 @@
+{
+  "base64": {
+    "decode": "Base64 解码",
+    "description": "使用 Base64 对文本进行快速编码或解码。",
+    "encode": "Base64 编码",
+    "inputTitle": "输入内容",
+    "optionsTitle": "Base64 选项",
+    "resultTitle": "输出结果",
+    "shortDescription": "对文本数据进行 Base64 编码或解码",
+    "title": "Base64 编解码",
+    "toolInfo": {
+      "description": "Base64 是一种将二进制数据转换为仅包含 64 个可打印 ASCII 字符的编码方式。虽然也可用于普通文本，但更常用于在仅支持纯文本的协议或媒介中安全传输二进制数据。",
+      "title": "什么是 Base64？"
+    }
+  },
+  "censor": {
+    "description": "快速屏蔽或替换文本中的指定词语，本地离线即刻处理。输入待处理文本并在选项中按行指定需过滤的敏感词，即可自动打码或替换为自定义词汇。",
+    "shortDescription": "快速屏蔽或替换文本中的敏感词",
+    "title": "敏感词屏蔽"
+  },
+  "createPalindrome": {
+    "description": "快速将任意文本生成正反读完全一致的回文内容，本地离线即刻处理，适合文字游戏、对称文本排版或趣味探索。",
+    "shortDescription": "将文本转换为正反读相同的回文",
+    "title": "生成回文"
+  },
+  "extractSubstring": {
+    "description": "输入文本并指定起始与结束位置，即可精准截取所需片段，本地离线即刻处理，适合数据处理、日志分析与长文本提取。",
+    "shortDescription": "按起止位置截取文本片段",
+    "title": "提取子字符串"
+  },
+  "hiddenCharacterDetector": {
+    "analysisOptions": "检测选项",
+    "category": "类型",
+    "description": "检测文本中隐藏的 Unicode 字符，尤其是常被用于伪装攻击的 RTL（从右到左）覆盖字符。",
+    "foundChars": "共检测到 {{count}} 个隐藏字符：",
+    "inputPlaceholder": "在此输入或粘贴待检测文本...",
+    "inputTitle": "待检测文本",
+    "invisibleChar": "不可见字符",
+    "invisibleFound": "发现不可见字符",
+    "longDescription": "帮助您排查文本中肉眼不可见的 Unicode 字符，特别是可能被恶意利用的从右到左（RTL）方向覆盖字符。工具可精准识别不可见字符、零宽字符及其他潜藏在普通文本中的异常 Unicode 序列。",
+    "noHiddenChars": "未在文本中检测到任何隐藏字符。",
+    "optionsDescription": "设置需要检测的隐藏字符类型及结果显示方式。",
+    "position": "位置",
+    "rtlAlert": "⚠️ 检测到 RTL 方向覆盖字符！该文本可能存在恶意伪装风险。",
+    "rtlFound": "发现 RTL 覆盖字符",
+    "rtlOverride": "RTL 覆盖字符",
+    "rtlWarning": "警告：检测到 RTL 方向覆盖字符，可能被用于文件名欺骗等攻击。",
+    "shortDescription": "检测文本中肉眼不可见的 Unicode 隐藏字符",
+    "summary": "检测摘要",
+    "title": "隐藏字符检测",
+    "totalChars": "隐藏字符总数：{{count}}",
+    "unicode": "Unicode 编码",
+    "zeroWidthChar": "零宽字符",
+    "zeroWidthFound": "发现零宽字符"
+  },
+  "join": {
+    "blankLinesAndTrailingSpaces": "空行与行尾空格",
+    "deleteBlankDescription": "自动跳过不包含任何文字的空行。",
+    "deleteBlankTitle": "移除空白行",
+    "deleteTrailingDescription": "清除每行末尾多余的空格和制表符。",
+    "deleteTrailingTitle": "移除行尾空格",
+    "description": "使用自定义分隔符将多行或零散的文本片段快速拼接为完整文本。",
+    "inputTitle": "待合并文本",
+    "joinCharacterDescription": "用于连接各文本片段的分隔字符（默认为空格）。",
+    "joinCharacterPlaceholder": "连接分隔符",
+    "resultTitle": "合并结果",
+    "shortDescription": "用指定分隔符将多段文本合并为一体",
+    "textMergedOptions": "合并选项",
+    "title": "合并文本行",
+    "toolInfo": {
+      "description": "将按行分隔的多段文本快速拼接为一段连续内容。您可以自由设置拼接字符，并按需过滤空白行及行尾多余的空格与制表符。",
+      "title": "什么是文本拼接工具？"
+    }
+  },
+  "palindrome": {
+    "description": "即时检测文本正反读是否一致，支持多种分隔符与多词回文校验，适合字谜游戏与对称文本验证。",
+    "shortDescription": "检测文本正读和倒读是否一致",
+    "title": "回文检测"
+  },
+  "passwordGenerator": {
+    "avoidAmbiguous": "排除易混淆字符（i、I、l、0、O）",
+    "description": "自定义长度与字符组合，本地离线生成高强度随机密码。支持小写字母、大写字母、数字及特殊符号，并可排除易混淆字符以提升可读性。",
+    "includeLowercase": "包含小写字母（a-z）",
+    "includeNumbers": "包含数字（0-9）",
+    "includeSymbols": "包含特殊符号",
+    "includeUppercase": "包含大写字母（A-Z）",
+    "lengthDesc": "密码长度（4 ~ 256 位）",
+    "lengthPlaceholder": "例如 12",
+    "optionsTitle": "密码选项",
+    "resultTitle": "生成的密码",
+    "shortDescription": "按自定义规则离线生成高强度随机密码",
+    "title": "随机密码生成",
+    "toolInfo": {
+      "description": "根据您设定的规则在本地离线生成高强度随机密码。支持自由调节长度、组合多种字符类型，并可自动避开容易看错的相似字符，非常适合为各类账号与应用创建安全口令。",
+      "title": "关于随机密码生成器"
+    }
+  },
+  "quote": {
+    "allowDoubleQuotation": "允许重复加引号",
+    "description": "按自定义规则为文本批量添加引号。",
+    "inputTitle": "输入文本",
+    "leftQuoteDescription": "左侧（开头）引号字符",
+    "processAsMultiLine": "按多行分别处理",
+    "quoteEmptyLines": "为空行也添加引号",
+    "quoteOptions": "引号选项",
+    "resultTitle": "加引号后的文本",
+    "rightQuoteDescription": "右侧（结尾）引号字符",
+    "shortDescription": "为文本批量添加自定义引号",
+    "title": "文本加引号",
+    "toolInfo": {
+      "description": "快速为文本或每一行内容添加成对引号。支持自定义左右引号符号、多行批处理以及控制是否处理空行，适合整理代码字符串、SQL 数据与文本排版。",
+      "title": "文本加引号"
+    }
+  },
+  "randomizeCase": {
+    "description": "快速将文本中的英文字母随机转为大写或小写，本地离线即刻处理，适合制作趣味排版、测试大小写敏感度或生成测试文本。",
+    "shortDescription": "随机切换文本中字母的大小写",
+    "title": "随机大小写"
+  },
+  "removeDuplicateLines": {
+    "description": "粘贴多行文本即可一键去除所有重复行，仅保留唯一内容，本地离线秒级处理，高效又干净。",
+    "shortDescription": "一键清除文本中重复出现的行",
+    "title": "删除重复行"
+  },
+  "repeat": {
+    "delimiterDescription": "每份重复文本之间的分隔符。",
+    "delimiterPlaceholder": "分隔符",
+    "description": "按指定次数和分隔符批量重复生成文本。",
+    "inputTitle": "输入文本",
+    "numberPlaceholder": "次数",
+    "repeatAmountDescription": "重复次数",
+    "repetitionsDelimiter": "重复分隔符",
+    "resultTitle": "输出结果",
+    "shortDescription": "按指定次数重复生成文本",
+    "textRepetitions": "重复设置",
+    "title": "重复文本",
+    "toolInfo": {
+      "description": "快速将指定文本重复生成多次，并支持自定义每次重复之间的连接分隔符。",
+      "title": "重复文本"
+    }
+  },
+  "reverse": {
+    "description": "输入任意文本即可逐字符快速倒序反转，完整保留空格与特殊符号，适合制作镜像文字、验证回文或趣味文本排版。",
+    "inputTitle": "待反转文本",
+    "processMultiLine": "按行分别反转",
+    "processMultiLineDescription": "将每一行内容各自独立反转。",
+    "resultTitle": "反转结果",
+    "reversalOptions": "反转选项",
+    "shortDescription": "逐字符反转任意文本",
+    "skipEmptyLines": "跳过空行",
+    "skipEmptyLinesDescription": "输出结果中自动移除空白行。",
+    "title": "反转文本",
+    "trimWhitespace": "去除首尾空格",
+    "trimWhitespaceDescription": "清除每行开头与结尾的多余空白字符。"
+  },
+  "rot13": {
+    "description": "使用 ROT13 替换密码对文本进行编码或解码。",
+    "inputTitle": "输入文本",
+    "resultTitle": "ROT13 结果",
+    "shortDescription": "使用 ROT13 算法对文本进行编解码",
+    "title": "ROT13 编解码",
+    "toolInfo": {
+      "description": "ROT13（轮转 13 位）是一种简单的字母替换密码，会将每个英文字母替换为字母表中其后第 13 个字母，属于凯撒密码的特例。由于英文字母共有 26 个，ROT13 互为逆运算——再次执行相同操作即可还原原文，因此编码与解码完全相同。",
+      "title": "什么是 ROT13？"
+    }
+  },
+  "rotate": {
+    "description": "将文本中的字符向左或向右循环移动指定位数。",
+    "inputTitle": "输入文本",
+    "processAsMultiLine": "按多行分别处理（每行独立移位）",
+    "resultTitle": "移位结果",
+    "rotateLeft": "向左移位",
+    "rotateRight": "向右移位",
+    "rotationOptions": "移位选项",
+    "shortDescription": "按指定位数左右循环移动文本中的字符",
+    "stepDescription": "移动的字符位数",
+    "title": "字符循环移位",
+    "toolInfo": {
+      "description": "将字符串中的字符按指定位数向左或向右循环平移，并支持对多行文本逐行独立移位。适用于简单的文本变换、模式生成或基础字符混淆。",
+      "title": "字符循环移位"
+    }
+  },
+  "split": {
+    "charAfterChunkDescription": "添加到每个分段末尾的字符",
+    "charBeforeChunkDescription": "添加到每个分段开头的字符",
+    "chunksDescription": "输出时平均拆分成的段数。",
+    "chunksTitle": "按指定段数拆分",
+    "description": "按指定字符、正则表达式、固定长度或段数将文本拆分为多个片段，本地离线即刻处理，适合数据整理与文本切分。",
+    "lengthDescription": "每个分段包含的字符数。",
+    "lengthTitle": "按固定长度拆分",
+    "outputSeparatorDescription": "各拆分片段之间的连接字符（默认为换行符“\\n”）。",
+    "outputSeparatorOptions": "输出分隔符设置",
+    "regexDescription": "用于拆分文本的正则表达式（默认按连续空格拆分）。",
+    "regexTitle": "按正则表达式拆分",
+    "resultTitle": "拆分结果",
+    "shortDescription": "按分隔符或长度将文本拆分为多段",
+    "splitSeparatorOptions": "拆分规则设置",
+    "symbolDescription": "用于拆分文本的分隔字符（默认为空格）。",
+    "symbolTitle": "按指定字符拆分",
+    "title": "拆分文本"
+  },
+  "statistic": {
+    "characterFrequencyAnalysis": "字符频率统计",
+    "characterFrequencyAnalysisDescription": "统计每个字符在文本中的出现次数与频率。",
+    "delimitersOptions": "分隔符设置",
+    "description": "全面分析文本，统计字数、字符数、行数及词频分布。",
+    "includeEmptyLines": "统计空行",
+    "includeEmptyLinesDescription": "计算总行数时将空白行一并计入。",
+    "inputTitle": "输入文本",
+    "resultTitle": "统计结果",
+    "sentenceDelimitersDescription": "输入用于断句的自定义标点（以英文逗号分隔），留空则使用默认规则。",
+    "sentenceDelimitersPlaceholder": "例如：., !, ?, 。",
+    "shortDescription": "统计文本的字数、行数与词频信息",
+    "statisticsOptions": "统计选项",
+    "title": "文本统计",
+    "toolInfo": {
+      "description": "全面分析输入文本并生成详细统计数据，涵盖字符数、词数、行数，以及字符与词语的出现频率分析。",
+      "title": "什么是 {{title}}？"
+    },
+    "wordDelimitersDescription": "输入自定义分界正则表达式以统计词数，留空则使用默认规则。",
+    "wordDelimitersPlaceholder": "例如：\\s.,;:!?\"«»()…",
+    "wordFrequencyAnalysis": "词频统计",
+    "wordFrequencyAnalysisDescription": "统计每个词语在文本中的出现次数与频率。"
+  },
+  "textReplacer": {
+    "description": "批量查找并替换文本中的指定内容或正则匹配项。",
+    "findPatternInText": "按普通文本查找",
+    "findPatternUsingRegexp": "按正则表达式查找",
+    "inputTitle": "原始文本",
+    "newTextPlaceholder": "替换为...",
+    "regexpDescription": "输入需要匹配的正则表达式。",
+    "replacePatternDescription": "输入用于替换的新文本。",
+    "replaceText": "替换为",
+    "resultTitle": "替换结果",
+    "searchPatternDescription": "输入需要查找替换的目标文本。",
+    "searchText": "查找内容",
+    "shortDescription": "快速批量查找并替换文本内容",
+    "title": "文本查找替换",
+    "toolInfo": {
+      "description": "快速批量替换文本中的指定内容，支持普通文本与正则表达式匹配。输入原文本与替换规则，本地离线即刻输出更新结果。",
+      "title": "文本查找替换"
+    }
+  },
+  "toMorse": {
+    "dashSymbolDescription": "表示摩尔斯电码中长信号（划）的符号。",
+    "description": "将输入文本转换为标准摩尔斯电码，并支持自定义点划符号。",
+    "dotSymbolDescription": "表示摩尔斯电码中短信号（点）的符号。",
+    "longSignal": "长信号（划）",
+    "resultTitle": "摩尔斯电码",
+    "shortDescription": "快速将文本编码为摩尔斯电码",
+    "shortSignal": "短信号（点）",
+    "title": "文本转摩尔斯电码"
+  },
+  "truncate": {
+    "addTruncationIndicator": "添加省略标记",
+    "charactersPlaceholder": "例如 ...",
+    "description": "将文本按指定字符上限进行截断。",
+    "indicatorDescription": "附加在截断处末尾（或开头）的提示符号（如 ...）。注意：该符号会计入总长度。",
+    "inputTitle": "输入文本",
+    "leftSideDescription": "从文本开头删除超出部分。",
+    "leftSideTruncation": "从左侧截断",
+    "lengthAndLines": "长度与换行",
+    "lineByLineDescription": "对每一行文本分别按上限截断。",
+    "lineByLineTruncating": "逐行截断",
+    "maxLengthDescription": "保留的最大字符数。",
+    "numberPlaceholder": "长度",
+    "resultTitle": "截断结果",
+    "rightSideDescription": "从文本末尾删除超出部分。",
+    "rightSideTruncation": "从右侧截断",
+    "shortDescription": "将文本按指定长度快速截断",
+    "suffixAndAffix": "截断省略符",
+    "title": "截断文本",
+    "toolInfo": {
+      "description": "在左侧输入文本并设定保留长度，右侧即可实时生成截断后的结果，支持从左/右侧截断、逐行截断以及添加省略号。",
+      "title": "截断文本"
+    },
+    "truncationSide": "截断方向"
+  },
+  "unicode": {
+    "caseOptionsTitle": "大小写选项",
+    "decode": "解码",
+    "description": "将文本转换为 Unicode 转义序列，或将其解码回可读文本。",
+    "encode": "编码",
+    "inputTitle": "输入内容",
+    "optionsTitle": "转换模式",
+    "resultTitle": "处理结果",
+    "shortDescription": "使用 Unicode 转义序列对文本进行编解码",
+    "title": "Unicode 编解码",
+    "toolInfo": {
+      "description": "在纯文本与 Unicode 转义序列（如 \\uXXXX）之间双向互转，编码时还可自由选择十六进制字母采用大写或小写。",
+      "title": "Unicode 编解码"
+    },
+    "uppercase": "大写十六进制"
+  },
+  "uppercase": {
+    "description": "一键将文本中的所有英文字母转换为大写格式。",
+    "inputTitle": "输入文本",
+    "resultTitle": "大写结果",
+    "shortDescription": "将文本中的字母转为大写",
+    "title": "转为大写"
+  },
+  "urlDecode": {
+    "inputTitle": "输入已编码的 URL 字符串",
+    "resultTitle": "解码结果",
+    "toolInfo": {
+      "description": "粘贴已编码的 URL 字符串，自动即时解码为可读文本。",
+      "longDescription": "将经过 URL 百分号编码的字符串还原为原始可读文本（即 URL 编码的逆操作）。常见的编码对照包括：%20 对应空格，%3A 对应冒号，%2F 对应斜杠，%3F 对应问号，百分号后的两位十六进制数字即代表对应字节码。",
+      "shortDescription": "快速对 URL 编码字符串进行解码还原",
+      "title": "URL 解码器"
+    }
+  },
+  "urlEncode": {
+    "encodingOption": {
+      "nonSpecialCharDescription": "勾选后，输入字符串中的所有字符（不仅限于特殊字符）都会被转换为 URL 百分号编码。",
+      "nonSpecialCharPlaceholder": "同时编码非特殊字符",
+      "title": "编码选项"
+    },
+    "inputTitle": "输入字符串",
+    "resultTitle": "URL 编码结果",
+    "toolInfo": {
+      "description": "对链接与查询参数进行标准 URL 百分号双向编码或解码。",
+      "longDescription": "支持标准 URL 百分号编码（%XX）与可读文本之间的双向实时互转，处理链接参数乱码或接口调试更顺手。",
+      "shortDescription": "链接与参数 %XX 双向编码解码",
+      "title": "URL 编解码"
+    }
+  },
+  "emailExtractor": {
+    "description": "从任意文本中一键提取所有电子邮箱地址，本地离线即刻整理成整洁列表。",
+    "options": {
+      "title": "提取选项",
+      "uniqueDesc": "结果中仅保留唯一的电子邮箱地址",
+      "uniqueTitle": "去除重复项"
+    },
+    "shortDescription": "从文本中批量提取电子邮箱地址",
+    "title": "邮箱提取器"
+  },
+  "slugGenerator": {
+    "description": "将任意文本转换为简洁规范、适合 URL 使用的别名（Slug）。",
+    "inputTitle": "输入文本",
+    "longDescription": "将任意文本转换为简洁、利于 SEO 的 URL 别名（Slug）。工具可一次处理空格、特殊字符、重音字母及多行内容，方便将博客标题、产品名称或页面标题批量生成统一、易读的 URL 路径段。",
+    "options": {
+      "caseDescription": "保留输入文本的原始大小写，而不自动转为小写",
+      "caseLabel": "区分大小写",
+      "title": "Slug 选项"
+    },
+    "resultTitle": "URL 别名",
+    "shortDescription": "根据文本生成适合 URL 的别名（Slug）",
+    "title": "URL 别名生成器"
+  },
+  "tableTextConverter": {
+    "title": "表格文本转换器",
+    "description": "在 Markdown、CSV、TSV、HTML、MySQL 查询输出和 JSON 格式之间自由转换表格文本。",
+    "shortDescription": "在 Markdown、CSV、HTML、MySQL 与 JSON 之间互转表格",
+    "longDescription": "支持在多种常见表格格式间双向转换，涵盖 Markdown 表格、CSV、TSV、HTML 表格、MySQL/CLI 查询输出以及 JSON 数组。粘贴任意受支持格式的表格并选择目标格式（支持自动识别源格式），本地离线即刻输出。非常适合将 MySQL 查询结果转为文档 Markdown、HTML 表格转为 CSV，或将 JSON 直观整理为表格。",
+    "inputTitle": "输入表格",
+    "resultTitle": "转换结果",
+    "options": "转换选项",
+    "inputFormat": "输入格式",
+    "outputFormat": "输出格式",
+    "autoDetect": "自动检测输入格式（推荐）",
+    "error": "错误"
+  },
+  "textCompare": {
+    "description": "对比两段文本并高亮标出所有差异，包括新增、删除和修改的内容。",
+    "inputTitle": "输入文本",
+    "longDescription": "快速识别两个文本版本之间的细微差异，清晰高亮新增、删除与修改部分，适合文档校对、版本比对与变更审阅，并支持在词级与字符级精度之间自由切换。",
+    "options": {
+      "charLevel": "字符级别",
+      "levelDesc": "选择比对的精细程度：词级别按词语高亮变更，字符级别可捕捉更细微的逐字差异。",
+      "title": "比对设置",
+      "wordLevel": "词级别"
+    },
+    "resultTitle": "差异高亮结果",
+    "shortDescription": "对比两段文本并即时高亮差异",
+    "title": "文本对比"
+  },
+  "urlEditor": {
+    "addParameter": "添加参数",
+    "credentialsNotSupported": "不支持包含用户名或密码的 URL。",
+    "delete": "删除",
+    "deleteParamAriaLabel": "删除第 {{row}} 行参数",
+    "generatedUrl": "生成的 URL",
+    "hash": "锚点（Fragment）",
+    "hashPlaceholder": "section",
+    "host": "主机",
+    "hostPlaceholder": "example.com",
+    "inputTitle": "输入 URL",
+    "invalidUrl": "无效的 URL",
+    "key": "键",
+    "noParameters": "暂无查询参数",
+    "paramKeyAriaLabel": "第 {{row}} 行参数键",
+    "paramValueAriaLabel": "第 {{row}} 行参数值",
+    "parseButton": "解析 URL",
+    "path": "路径",
+    "pathPlaceholder": "search",
+    "protocol": "协议",
+    "queryParameters": "查询参数",
+    "toolInfo": {
+      "description": "粘贴 URL 并点击“解析 URL”，即可可视化查看和编辑其各个组成部分。",
+      "longDescription": "将 URL 拆解为协议、主机、路径、锚点与查询参数，支持逐项可视化编辑。修改输入地址后，再次点击“解析 URL”即可刷新详情。可自由增删改参数并一键复制新链接，全程本地离线处理，无任何网络请求。",
+      "shortDescription": "解析并可视化编辑 URL 结构与查询参数",
+      "title": "URL 编辑器"
+    },
+    "urlDetails": "URL 详情",
+    "value": "值"
+  },
+  "bcrypt": {
+    "title": "Bcrypt 哈希",
+    "inputTitle": "输入字符串",
+    "resultTitle": "哈希结果",
+    "shortDescription": "使用 Bcrypt 算法计算字符串哈希",
+    "description": "使用 Bcrypt 算法安全地对字符串进行加盐哈希计算。",
+    "options": {
+      "title": "选项",
+      "saltTitle": "加盐轮数（Salt Rounds）",
+      "saltDesc": "设置哈希计算使用的加盐轮数（数值越高耗时越长、安全性越强）。"
+    },
+    "toolInfo": {
+      "title": "什么是 Bcrypt？",
+      "longDescription": "Bcrypt 是一种专为安全存储密码等敏感信息而设计的慢哈希算法，可通过加盐轮数灵活控制计算成本以抵御暴力破解。"
+    }
+  },
+  "cleanText": {
+    "title": "排版清洗",
+    "description": "专治从 PDF 或网页复制出来的异常断行，一键合并换行、中英文补空格并规范标点。",
+    "shortDescription": "修复 PDF 复制断行，规范中英文间距"
+  }
+}

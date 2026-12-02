@@ -1,0 +1,174 @@
+{
+  "compressPdf": {
+    "compressedFileSize": "压缩后大小",
+    "compressingPdf": "正在压缩 PDF...",
+    "compressionLevel": "压缩级别",
+    "compressionSettings": "压缩设置",
+    "description": "基于 Ghostscript 缩减 PDF 文件体积，同时兼顾文档清晰度。",
+    "errorCompressingPdf": "压缩 PDF 失败：{{error}}",
+    "errorReadingPdf": "无法读取该 PDF 文件，请确认文件完整有效。",
+    "fileSize": "原始大小",
+    "highCompression": "高压缩",
+    "highCompressionDescription": "最大限度缩减体积，画质会有一定下降",
+    "inputTitle": "输入 PDF",
+    "longDescription": "借助 Ghostscript 与 WebAssembly 在本地压缩 PDF 文件。整个过程无需上传服务器，确保文档隐私安全，大幅缩减体积以便邮件发送、网页上传或节省本地空间。",
+    "lowCompression": "低压缩",
+    "lowCompressionDescription": "适度缩减体积，尽量保留原始清晰度",
+    "mediumCompression": "均衡压缩",
+    "mediumCompressionDescription": "在文件体积与画面质量之间取得平衡",
+    "pages": "总页数",
+    "resultTitle": "压缩后的 PDF",
+    "shortDescription": "本地安全压缩 PDF 文件体积",
+    "title": "压缩 PDF"
+  },
+  "convertToPdf": {
+    "description": "将 PNG、GIF、JPG、WEBP、HEIC、HEIF 等格式图片转换为 PDF，支持调整缩放比例与页面方向。",
+    "shortDescription": "将多格式图片转换为 PDF，支持缩放与方向设置",
+    "title": "图片转 PDF",
+    "inputTitle": "输入图片",
+    "options": {
+      "a4": "A4 页面",
+      "fullsize": "原始尺寸（按图片大小）",
+      "image": "图片",
+      "landscape": "横向",
+      "orientation": "页面方向",
+      "portrait": "纵向",
+      "scale": "缩放比例",
+      "type": "页面规格"
+    },
+    "resultTitle": "生成的 PDF"
+  },
+  "editor": {
+    "description": "专业 PDF 编辑器，支持添加文本、批注绘图、高亮标记、电子签名、表单填写与导出。",
+    "shortDescription": "支持批注、高亮、签名与表单填写的 PDF 编辑器",
+    "title": "PDF 编辑器",
+    "upload": "导入 PDF",
+    "clear": "清空"
+  },
+  "merge": {
+    "inputTitle": "输入 PDF",
+    "loadingText": "正在处理页面...",
+    "resultTitle": "合并后的 PDF",
+    "toolInfo": {
+      "description": "导入多个 PDF 文件后，按顺序将其中的所有页面合并为一份完整的 PDF 文档。",
+      "title": "如何使用合并 PDF"
+    }
+  },
+  "mergePdf": {
+    "description": "将多个 PDF 文件合并为一份文档。",
+    "inputTitle": "输入 PDF",
+    "mergingPdfs": "正在合并 PDF...",
+    "pdfOptions": "合并选项",
+    "resultTitle": "合并后的 PDF",
+    "shortDescription": "将多个 PDF 文件合并为一份文档",
+    "sortByFileName": "按文件名排序",
+    "sortByFileNameDescription": "按文件名字母及数字顺序排列",
+    "sortByUploadOrder": "按导入顺序排序",
+    "sortByUploadOrderDescription": "保持文件导入时的先后顺序",
+    "title": "合并 PDF",
+    "toolInfo": {
+      "description": "将多个 PDF 文件按指定排序方式合并为一份文档，方便整理、归档与分享。",
+      "title": "合并 PDF 文件"
+    }
+  },
+  "pdfToEpub": {
+    "description": "将 PDF 文档转换为 EPUB 格式，提升电子书阅读器上的阅读体验。",
+    "shortDescription": "将 PDF 文档转换为 EPUB 电子书",
+    "title": "PDF 转 EPUB"
+  },
+  "pdfToPng": {
+    "description": "将 PDF 每一页转换为高清 PNG 图片。",
+    "longDescription": "导入 PDF 文档，即可在本地将每一页批量转换为高质量 PNG 图片，适合提取配图或单独分享指定页面。所有转换均在本地完成，文件不会上传。",
+    "shortDescription": "将 PDF 页面转换为 PNG 图片",
+    "title": "PDF 转 PNG"
+  },
+  "protectPdf": {
+    "description": "在本地为 PDF 文件设置打开密码，保护文档安全。",
+    "shortDescription": "为 PDF 文档添加密码保护",
+    "title": "PDF 加密保护"
+  },
+  "rotatePdf": {
+    "allPagesWillBeRotated": "将旋转全部 {{count}} 页",
+    "angleOptions": {
+      "clockwise90": "顺时针 90°",
+      "counterClockwise270": "逆时针 90°（270°）",
+      "upsideDown180": "180°（上下翻转）"
+    },
+    "applyToAllPages": "应用于所有页面",
+    "description": "按指定角度旋转 PDF 中的全部或部分页面。",
+    "inputTitle": "输入 PDF",
+    "longDescription": "支持将 PDF 页面顺时针 90°、180° 或逆时针 90° 旋转，快速校正扫描歪斜、方向颠倒的文档或适配打印排版。",
+    "pageRangesDescription": "输入页码或范围，多个项用英文逗号分隔（例如：1,3,5-7）",
+    "pageRangesPlaceholder": "例如：1,5-8",
+    "pagesWillBeRotated": "将旋转 {{count}} 页",
+    "pdfPageCount": "共 {{count}} 页",
+    "resultTitle": "旋转后的 PDF",
+    "rotatingPages": "正在旋转页面...",
+    "rotationAngle": "旋转角度",
+    "rotationSettings": "旋转设置",
+    "shortDescription": "旋转 PDF 文档中的页面方向",
+    "title": "旋转 PDF",
+    "toolInfo": {
+      "description": "可对 PDF 全部页面或指定页码进行旋转。选择顺时针 90°、180° 或逆时针 90° 后即可处理；如需仅旋转部分页面，取消勾选“应用于所有页面”，并输入以英文逗号分隔的页码或区间（如 1,3,5-7）。",
+      "title": "如何使用旋转 PDF"
+    }
+  },
+  "splitPdf": {
+    "description": "按页码或区间从 PDF 文档中拆分并提取所需页面。",
+    "extractingPages": "正在拆分提取页面...",
+    "inputTitle": "输入 PDF",
+    "pageExtractionPreview": "将提取 {{count}} 页",
+    "pageRangesDescription": "输入页码或范围，多个项用英文逗号分隔（例如：1,3,5-7）",
+    "pageRangesPlaceholder": "例如：1,5-8",
+    "pageSelection": "页面选择",
+    "pdfPageCount": "共 {{count}} 页",
+    "resultTitle": "拆分后的 PDF",
+    "shortDescription": "从 PDF 文档中拆分提取指定页面",
+    "title": "拆分 PDF",
+    "toolInfo": {
+      "description": "从 PDF 文档中按需拆分并提取指定页面，支持输入单个页码或多个连续页码区间。",
+      "title": "拆分 PDF"
+    }
+  },
+  "formBuilder": {
+    "title": "PDF 表单制作",
+    "description": "可视化设计与制作交互式 PDF 表单。支持拖放添加单行/多行文本框、复选框、单选按钮、标签等控件，自由调整样式并一键导出。",
+    "shortDescription": "通过拖放控件快速设计交互式 PDF 表单",
+    "toolbox": {
+      "title": "控件箱",
+      "checkbox": "复选框",
+      "radio": "单选按钮",
+      "label": "文本标签",
+      "text": "单行文本框",
+      "textarea": "多行文本框"
+    },
+    "file": {
+      "upload": "导入 PDF",
+      "export": "导出并下载",
+      "clear": "清空"
+    }
+  },
+  "extractImagesFromPdf": {
+    "description": "无损提取 PDF 文档中内嵌的全部图片。",
+    "inputTitle": "输入 PDF",
+    "longDescription": "导入 PDF 后自动扫描并提取其中内嵌的所有图片，保留原始分辨率与画质，支持 JPG、PNG 等常见格式，适合提取文档插图、照片与扫描页素材。",
+    "resultTitle": "提取的图片",
+    "shortDescription": "从 PDF 文档中提取内嵌图片",
+    "title": "从 PDF 提取图片"
+  },
+  "imagesToA4Pdf": {
+    "title": "多图转 PDF",
+    "description": "将多张图片或电子发票自动居中排版（每页 1/2/4 张），一键合并生成标准 A4 PDF。",
+    "shortDescription": "发票与多图自动排版合并 A4"
+  },
+  "pdfWatermark": {
+    "title": "添加水印",
+    "description": "离线为 PDF 每一页添加自定义中文斜向平铺水印，自由调节字号、角度与透明度。",
+    "shortDescription": "为每页铺满中文防盗水印"
+  },
+  "pdfPageOrganizer": {
+    "title": "删页与重排",
+    "description": "直观预览 PDF 每一页缩略图，轻松删除空白页、旋转方向或调整页面先后顺序。",
+    "shortDescription": "看缩略图删空白页、旋转与调序"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "xmlBeautifier": {
+    "description": "使用规范的缩进和换行格式化 XML，提升可读性。",
+    "indentation": "缩进",
+    "inputTitle": "输入 XML",
+    "resultTitle": "格式化后的 XML",
+    "shortDescription": "格式化并美化 XML 代码",
+    "title": "XML 格式化",
+    "options": {
+      "title": "选项",
+      "preserveAttributesTitle": "保留属性格式",
+      "preserveAttributesDesc": "保留原有 XML 属性的排版格式与排列顺序"
+    },
+    "toolInfo": {
+      "description": "按规范的缩进与间距重新排版 XML 数据，使节点层级清晰明了，便于阅读和维护。",
+      "title": "XML 格式化"
+    },
+    "useSpaces": "使用空格",
+    "useSpacesDescription": "使用空格进行缩进",
+    "useTabs": "使用制表符",
+    "useTabsDescription": "使用制表符（Tab）进行缩进"
+  },
+  "xmlValidator": {
+    "description": "校验 XML 文档的语法与结构是否规范。",
+    "placeholder": "在此粘贴或导入 XML...",
+    "shortDescription": "校验 XML 语法与结构错误",
+    "title": "XML 校验",
+    "toolInfo": {
+      "description": "检查 XML 的语法与结构是否符合规范，并对发现的语法错误提供详细的定位提示。",
+      "title": "XML 校验"
+    }
+  },
+  "xmlViewer": {
+    "description": "以树状视图浏览和分析 XML 文档结构。",
+    "inputTitle": "输入 XML",
+    "resultTitle": "XML 树状视图",
+    "title": "XML 查看器",
+    "toolInfo": {
+      "description": "以层级树状结构展示 XML 数据，便于直观展开、浏览与理解复杂 XML 文档的节点关系。",
+      "title": "XML 查看器"
+    }
+  }
+}

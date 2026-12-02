@@ -1,0 +1,117 @@
+{
+  "wordToPdf": {
+    "title": "Word 转 PDF",
+    "description": "将 Word (.docx) 文档本地高保真转换为矢量 PDF，支持纸张尺寸与页面方向设置。",
+    "shortDescription": "将 Word (.docx) 一键转为高清矢量 PDF",
+    "longDescription": "离线将 Word (.docx) 文档排版并导出为可复制文字的高清矢量 PDF，无需安装 Office 或 WPS。"
+  },
+  "pdfToWord": {
+    "title": "PDF 转文档",
+    "description": "提取 PDF 文档逐页内容，导出为可编辑的 Word (.docx)、Markdown 或纯文本文件。",
+    "shortDescription": "导出为 Word · Markdown · TXT",
+    "longDescription": "支持从文字型 PDF 中按页提取段落并生成可编辑的 .docx、.md 或 .txt 文件。"
+  },
+  "wordToMarkdown": {
+    "title": "Word 导出文本",
+    "description": "把 Word (.docx) 文档快速转为干净的 Markdown、网页 HTML 或纯文本。",
+    "shortDescription": "导出为 Markdown · HTML · TXT",
+    "longDescription": "完整保留标题、列表与段落结构，轻松将 Word 文档转为 Markdown、HTML 或纯文本。"
+  },
+  "markdownToDoc": {
+    "title": "Markdown 导出",
+    "description": "将 Markdown 文件或文本精美排版并导出为矢量 PDF、Word (.docx) 或独立 HTML。",
+    "shortDescription": "导出为 PDF · Word · HTML",
+    "longDescription": "支持上传 .md 文件或直接粘贴内容，自动应用清晰的中文排版样式导出 PDF、Word 或 HTML。"
+  },
+  "excelConverter": {
+    "title": "Excel 转换",
+    "description": "读取 Excel (.xlsx/.xls) 工作表，导出为高清表格 PDF、CSV、JSON 或 HTML。",
+    "shortDescription": "导出为 PDF · CSV · JSON · HTML",
+    "longDescription": "支持自由切换工作表与纸张方向，快速将电子表格转为矢量 PDF 或标准数据文件。"
+  },
+  "dataToExcel": {
+    "title": "转 Excel 表格",
+    "description": "把 CSV 表格或 JSON 对象数组一键导出为标准 Excel (.xlsx) 工作簿。",
+    "shortDescription": "CSV 或 JSON 一键生成 .xlsx",
+    "longDescription": "支持上传文件或粘贴数据，自动计算合适列宽并生成可直接打开编辑的 .xlsx 工作簿。"
+  },
+  "htmlConverter": {
+    "title": "网页转文档",
+    "description": "将网页 HTML 文件或源码离线转换为矢量 PDF、Word (.docx) 或 Markdown。",
+    "shortDescription": "HTML 导出为 PDF · Word · MD",
+    "longDescription": "支持上传 .html 文件或直接粘贴代码，一键离线生成矢量 PDF、可编辑文档或 Markdown。"
+  },
+  "textToDoc": {
+    "title": "纯文本排版导出",
+    "description": "将纯文本 (.txt) 调整字号与行距后，排版导出为清爽的 PDF 或 Word 文档。",
+    "shortDescription": "TXT 排版生成 PDF · Word",
+    "longDescription": "适合将笔记、文稿、日志等纯文本一键排版并保存为舒适易读的 PDF 或 .docx 文件。"
+  },
+  "audioConverter": {
+    "description": "在多种常见音频格式之间进行转换。",
+    "inputTitle": "输入音频",
+    "longDescription": "支持在多种常见音频格式之间快速互转，满足不同设备与播放场景的格式需求。",
+    "outputFormat": "输出格式",
+    "outputFormatDescription": "选择目标输出音频格式",
+    "outputTitle": "转换后的音频",
+    "shortDescription": "将音频文件转换为多种常用格式",
+    "title": "音频格式转换"
+  },
+  "convertToJPG": {
+    "description": "将多种格式的图片转换为 JPG，支持自定义输出画质与透明背景填充色。",
+    "failedToConvert": "图片转换为 JPG 失败，请重试。",
+    "inputTitle": "输入图片",
+    "options": {
+      "colorDescription": "背景颜色（用于填充透明背景）",
+      "quality": "输出画质：",
+      "qualityDescription": "数值越高画质越好，文件体积也越大",
+      "title": "转换设置"
+    },
+    "resultTitle": "JPG 图片",
+    "shortDescription": "将图片转换为 JPG 格式并自定义画质",
+    "title": "图片转 JPG"
+  },
+  "convertToWebp": {
+    "description": "将多种格式的图片转换为 WebP，支持自定义输出画质与透明背景填充色。",
+    "failedToConvert": "图片转换为 WebP 失败，请重试。",
+    "inputTitle": "输入图片",
+    "options": {
+      "colorDescription": "背景颜色（用于填充透明背景）",
+      "quality": "输出画质：",
+      "qualityDescription": "数值越高画质越好，文件体积也越大",
+      "title": "转换设置"
+    },
+    "resultTitle": "WebP 图片",
+    "shortDescription": "将图片转换为 WebP 格式并自定义画质",
+    "title": "图片转 WebP"
+  },
+  "videoToGif": {
+    "description": "将视频转换为 GIF 动图，支持截取指定时间片段，轻松制作便于分享的动态图片。",
+    "inputTitle": "输入视频",
+    "options": {
+      "endTime": "结束时间",
+      "high": "高",
+      "low": "低",
+      "mid": "中",
+      "quality": "画质",
+      "startTime": "开始时间",
+      "timestamps": "时间范围",
+      "ultra": "超高"
+    },
+    "resultTitle": "输出 GIF",
+    "shortDescription": "将视频转换为 GIF 动图",
+    "title": "视频转 GIF"
+  },
+  "pptToPdf": {
+    "title": "PPT 转文档",
+    "description": "离线解析 PowerPoint (.pptx) 幻灯片，导出为高清 PDF、Markdown 或纯文本。",
+    "shortDescription": "导出为 PDF · Markdown · TXT",
+    "longDescription": "支持单个或多个 .pptx 文件批量解析幻灯片内容并导出为矢量 PDF、Markdown 或纯文本。"
+  },
+  "subtitleConverter": {
+    "title": "字幕转换提纯",
+    "description": "支持 SRT / VTT / ASS / SSA 字幕互转、时间轴整体偏移及一键提取无时间轴纯文稿。",
+    "shortDescription": "SRT · VTT · ASS 互转与提纯文稿",
+    "longDescription": "剪辑视频、整理课程与会议纪要的好帮手，支持字幕格式互转、平移时间轴和提取纯文稿。"
+  }
+}

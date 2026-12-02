@@ -1,0 +1,223 @@
+{
+  "arithmeticSequence": {
+    "commonDifferenceDescription": "相邻两项的公差（d）",
+    "description": "根据首项、公差与项数快速生成等差数列。",
+    "firstTermDescription": "数列的首项（a₁）",
+    "numberOfTermsDescription": "生成的总项数（n）",
+    "outputFormat": "输出格式",
+    "resultTitle": "生成的数列",
+    "separatorDescription": "各项之间的分隔符",
+    "sequenceParameters": "数列参数",
+    "shortDescription": "按自定义参数生成等差数列",
+    "title": "等差数列",
+    "toolInfo": {
+      "description": "等差数列是指从第二项起，每一项与前一项的差都等于同一个常数的数列，这个常数称为公差（d）。给定首项（a₁）与公差（d）后，逐项累加公差即可得到整个数列。",
+      "title": "什么是等差数列？"
+    }
+  },
+  "generate": {
+    "arithmeticSequenceOption": "数列参数选项",
+    "description": "自定义起始值、步长和数量，快速生成一组数字序列。",
+    "numberOfElementsDescription": "要生成的数字总数。",
+    "resultTitle": "生成的数字",
+    "separator": "分隔符",
+    "separatorDescription": "用于分隔数列中各个数字的字符。",
+    "shortDescription": "按自定义参数生成数字序列",
+    "startSequenceDescription": "数列的起始数字。",
+    "stepDescription": "每项递增的步长值。",
+    "title": "生成数字序列",
+    "toolInfo": {
+      "description": "根据自定义参数快速生成规律的数字序列，支持自由指定起始值、递增步长、生成数量与输出分隔符。",
+      "title": "生成数字序列"
+    }
+  },
+  "ohmsLaw": {
+    "description": "快速计算电路中的电压、电流与电阻。",
+    "longDescription": "基于欧姆定律（V = I × R），已知电压（V）、电流（I）、电阻（R）中的任意两项即可一键求出第三项。适用于电路设计、电子制作及电气学习中的日常换算。",
+    "shortDescription": "根据欧姆定律计算电路中的电压、电流或电阻",
+    "title": "欧姆定律"
+  },
+  "randomNumberGenerator": {
+    "description": "按自定义范围与规则离线生成安全随机数。",
+    "error": {
+      "generationFailed": "随机数生成失败，请检查输入参数。"
+    },
+    "info": {
+      "description": "随机数生成器可在指定范围内产生不可预测的随机数值。本工具采用密码学安全随机算法，确保结果分布均匀随机，适用于抽签、游戏、统计抽样及软件测试。",
+      "title": "什么是随机数生成器？"
+    },
+    "longDescription": "在指定数值范围内批量生成随机整数或小数，支持设置是否允许重复、按升序排列以及自定义输出分隔符，适合模拟测试、抽奖与统计分析。",
+    "options": {
+      "generation": {
+        "allowDecimals": {
+          "description": "生成带小数的随机数，而非仅限整数",
+          "title": "允许小数"
+        },
+        "allowDuplicates": {
+          "description": "允许同一个数字在结果中重复出现",
+          "title": "允许重复"
+        },
+        "countDescription": "生成的随机数个数（1 ~ 10,000）",
+        "sortResults": {
+          "description": "将生成的随机数按升序排列",
+          "title": "结果排序"
+        },
+        "title": "生成选项"
+      },
+      "output": {
+        "separatorDescription": "用于分隔多个随机数的字符",
+        "title": "输出设置"
+      },
+      "range": {
+        "maxDescription": "最大值（包含）",
+        "minDescription": "最小值（包含）",
+        "title": "范围设置"
+      }
+    },
+    "result": {
+      "count": "数量",
+      "hasDuplicates": "包含重复项",
+      "isSorted": "已排序",
+      "range": "范围",
+      "title": "生成的随机数"
+    },
+    "shortDescription": "在自定义范围内生成随机整数或小数",
+    "title": "随机数生成器"
+  },
+  "randomPortGenerator": {
+    "description": "按自定义范围生成随机网络端口，并自动标注常见端口对应的服务。",
+    "error": {
+      "generationFailed": "随机端口生成失败，请检查输入参数。"
+    },
+    "info": {
+      "description": "可在指定区间内快速生成随机网络端口号，遵循 IANA 端口分配标准并支持识别常见网络服务，适合本地开发调试、服务部署与规避端口冲突。",
+      "title": "什么是随机端口生成器？"
+    },
+    "longDescription": "支持在知名端口、注册端口、动态端口或自定义范围内批量生成随机端口号，并自动识别常见端口服务，助您轻松完成开发测试与网络配置。",
+    "options": {
+      "generation": {
+        "allowDuplicates": {
+          "description": "允许同一个端口在结果中重复出现",
+          "title": "允许重复"
+        },
+        "countDescription": "生成的随机端口数量（1 ~ 1,000）",
+        "sortResults": {
+          "description": "将生成的端口按升序排列",
+          "title": "结果排序"
+        },
+        "title": "生成选项"
+      },
+      "output": {
+        "separatorDescription": "用于分隔多个端口号的字符",
+        "title": "输出设置"
+      },
+      "range": {
+        "custom": "自定义范围",
+        "dynamic": "动态端口（49152 ~ 65535）",
+        "maxPortDescription": "最大端口号（1 ~ 65535）",
+        "minPortDescription": "最小端口号（1 ~ 65535）",
+        "registered": "注册端口（1024 ~ 49151）",
+        "title": "端口范围设置",
+        "wellKnown": "知名端口（1 ~ 1023）"
+      }
+    },
+    "result": {
+      "count": "数量",
+      "hasDuplicates": "包含重复项",
+      "isSorted": "已排序",
+      "portDetails": "端口详情",
+      "range": "端口范围",
+      "title": "生成的随机端口"
+    },
+    "shortDescription": "在指定范围内生成随机网络端口号",
+    "title": "随机端口生成器"
+  },
+  "slackline": {
+    "description": "估算扁带或绳索的受力张力",
+    "longDescription": "本计算器按荷载作用于绳索正中位置进行近似估算，仅供科普与参考，切勿直接用于高空或安全承重判断。",
+    "shortDescription": "估算扁带或晾衣绳的大致张力（请勿将其作为安全承重依据）",
+    "title": "扁带张力计算"
+  },
+  "sphereArea": {
+    "description": "计算球体的表面积",
+    "longDescription": "使用公式 A = 4πr² 计算球体表面积。支持输入半径求表面积，也可输入表面积反推所需半径，适用于几何学习与工程估算。",
+    "shortDescription": "根据半径计算球体表面积，或由表面积反推半径",
+    "title": "球体表面积"
+  },
+  "sphereVolume": {
+    "description": "计算球体的体积",
+    "longDescription": "使用公式 V = (4/3)πr³ 计算球体体积。支持输入半径或直径求体积，也可输入体积反推半径，适用于物理、几何及工程计算。",
+    "shortDescription": "根据半径或直径计算球体体积",
+    "title": "球体体积"
+  },
+  "sum": {
+    "description": "计算一组数字的总和。输入以逗号或换行符分隔的数字，即可即时得出合计结果。",
+    "example1Description": "此示例演示计算十个按行排列的正整数之和，合计结果为 19494。",
+    "example1Title": "十个正数之和",
+    "example2Description": "此示例启用“智能提取”模式，直接从描述公园植树情况的文本中自动识别所有数字并计算总计 75 棵树。",
+    "example2Title": "统计公园里的树木总数",
+    "example3Description": "此示例将 90 个正数、负数、整数与小数以逗号分隔输入，全部相加后恰好相互抵消，输出结果为 0。",
+    "example3Title": "整数与小数混合求和",
+    "example4Description": "此示例开启“显示累计和”选项，逐步输出 0 到 9 相加过程中的每一步中间结果：0、1（0+1）、3（0+1+2）、6（0+1+2+3）、10（0+1+2+3+4）……",
+    "example4Title": "数字的累计和",
+    "extractionTypes": {
+      "delimiter": {
+        "description": "在此自定义数字分隔符（默认为换行符）。",
+        "title": "按分隔符拆分"
+      },
+      "smart": {
+        "description": "自动从任意文本中识别并提取数字。",
+        "title": "智能提取求和"
+      }
+    },
+    "inputTitle": "输入数字",
+    "numberExtraction": "数字提取方式",
+    "printRunningSum": "显示累计和",
+    "printRunningSumDescription": "逐项输出累加过程中的每一步中间总和。",
+    "resultTitle": "总和",
+    "runningSum": "累计和",
+    "shortDescription": "快速计算一组数字的总和",
+    "title": "数字求和",
+    "toolInfo": {
+      "description": "本地离线快速计算一组数字的总和。支持以逗号、空格、换行符或任意字符分隔数字，也可直接粘贴整段含数字的文本，通过智能提取模式自动识别数值并汇总求和。",
+      "title": "什么是数字求和工具？"
+    }
+  },
+  "voltageDropInWire": {
+    "description": "计算双芯电缆的往返电压降与功率损耗",
+    "longDescription": "综合考虑电缆长度、导线截面积（线规）、导体电阻率及负载电流，快速计算双芯电缆的往返压降、线路总电阻与发热功率损耗，辅助电气设计与布线选型，确保负载端电压处于安全范围。",
+    "shortDescription": "根据线长、材质与电流计算电缆压降和线损",
+    "title": "电缆往返压降计算"
+  },
+  "byteConverter": {
+    "description": "在不同字节单位之间换算数据大小，同时支持 SI（十进制）与 IEC（二进制）标准，并支持多行批量换算。",
+    "inputTitle": "输入数值",
+    "outputTitle": "换算结果",
+    "shortDescription": "快速换算不同字节单位的数据大小",
+    "title": "字节单位换算",
+    "unit": {
+      "from": "选择输入数值的原始单位（例如 KB、MB、GiB）。",
+      "precision": "换算结果保留的小数位数。",
+      "title": "换算选项",
+      "to": "选择要换算成的目标单位。"
+    }
+  },
+  "numberToWords": {
+    "description": "将数字转换为对应语言的文字读法，输出结果会自动匹配当前应用语言。",
+    "inputTitle": "输入数字",
+    "options": {
+      "title": "选项",
+      "uppercase": "全部大写",
+      "uppercaseDescription": "以全大写形式输出英文文字，常用于支票、发票及法律文书。",
+      "useAnd": "包含 \"and\"",
+      "useAndDescription": "在合适位置插入 \"and\"（例如英文中的 \"One Hundred and Twenty\"）。"
+    },
+    "outputTitle": "文字结果",
+    "shortDescription": "将数字转换为文字读法",
+    "title": "数字转文字",
+    "toolInfo": {
+      "description": "将数字快速转换为对应的文字表述。输出结果会自动跟随当前应用语言，无需额外设置；每行输入一个数字即可批量独立转换。",
+      "title": "什么是数字转文字工具？"
+    }
+  }
+}

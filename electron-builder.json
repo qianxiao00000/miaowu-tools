@@ -1,0 +1,36 @@
+{
+  "appId": "com.miaowu.tools",
+  "productName": "喵呜工具",
+  "directories": {
+    "output": "release"
+  },
+  "asar": true,
+  "npmRebuild": false,
+  "electronLanguages": ["zh-CN", "en-US"],
+  "afterPack": "electron/afterPack.cjs",
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "package.json",
+    "!node_modules/**/*",
+    "!dist/locales/de/**/*",
+    "!dist/locales/es/**/*",
+    "!dist/locales/fr/**/*",
+    "!dist/locales/hi/**/*",
+    "!dist/locales/ja/**/*",
+    "!dist/locales/nl/**/*",
+    "!dist/locales/pt/**/*",
+    "!dist/locales/ru/**/*",
+    "!dist/locales/uk/**/*"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "dir",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "public/cat-icon.png",
+    "signAndEditExecutable": true
+  }
+}
